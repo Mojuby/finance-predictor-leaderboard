@@ -119,7 +119,9 @@ class Tracker:
             sys.exit(f"Missing {', '.join(missing)} in backend/.env — see README.")
         self.youtube = build("youtube", "v3", developerKey=YOUTUBE_API_KEY, cache_discovery=False)
         self.gemini = genai.Client(api_key=GEMINI_API_KEY)
-        self.model = self._pick_model()
+        self.models = self._usable_models()
+        self.model = self.models.pop(0)
+        self.quota_exhausted = False
         self.transcripts = YouTubeTranscriptApi()
         self._last_gemini_call = 0.0
         self._prices: Dict[str, Optional[pd.Series]] = {}
@@ -127,25 +129,23 @@ class Tracker:
         (CACHE_DIR / "extractions").mkdir(parents=True, exist_ok=True)
 
     # -------------------------------------------------------- model choice ---
-    def _pick_model(self) -> str:
-        """Use GEMINI_MODEL if this key can call it; otherwise pick an available Flash model.
-        Google retires model names often (gemini-pro and 1.5 are gone), so never hard-fail on a name."""
+    def _usable_models(self) -> List[str]:
+        """GEMINI_MODEL first if available, then other Flash models as fallbacks.
+        Each model has its own free daily quota, so falling back stretches a free key further.
+        Google retires model names often, so never hard-fail on a name."""
         try:
             names = [m.name.removeprefix("models/") for m in self.gemini.models.list()
                      if "generateContent" in (m.supported_actions or [])]
         except Exception as e:
             log(f"Could not list Gemini models ({e}); trying {GEMINI_MODEL} anyway")
-            return GEMINI_MODEL
-        if GEMINI_MODEL in names:
-            log(f"Gemini model: {GEMINI_MODEL}")
-            return GEMINI_MODEL
-        skip = ("tts", "image", "live", "audio", "embed", "preview", "exp")
-        flash = [n for n in names if "flash" in n and not any(s in n for s in skip)]
-        if not flash:
+            return [GEMINI_MODEL]
+        skip = ("tts", "image", "live", "audio", "embed", "preview", "exp", "transcribe")
+        flash = sorted((n for n in names if "flash" in n and not any(x in n for x in skip)), reverse=True)
+        ordered = ([GEMINI_MODEL] if GEMINI_MODEL in names else []) + [n for n in flash if n != GEMINI_MODEL]
+        if not ordered:
             sys.exit(f"No usable Gemini model for this key. Available: {names}")
-        chosen = sorted(flash)[-1]
-        log(f"'{GEMINI_MODEL}' not available for this key; using {chosen}. Set GEMINI_MODEL in .env to pin it.")
-        return chosen
+        log(f"Gemini model: {ordered[0]}" + (f" (fallbacks: {', '.join(ordered[1:])})" if len(ordered) > 1 else ""))
+        return ordered
 
     # ------------------------------------------------------------- YouTube ---
     def resolve_channel(self, creator: Dict) -> Optional[Dict]:
@@ -161,27 +161,39 @@ class Tracker:
                 "uploads": ch["contentDetails"]["relatedPlaylists"]["uploads"]}
 
     def list_candidate_videos(self, uploads_playlist: str) -> List[Dict]:
-        """Walk the uploads playlist (1 quota unit/page vs 100 for search) back to START_DATE."""
-        videos, token = [], None
-        while len(videos) < MAX_VIDEOS_PER_CREATOR:
+        """Walk the uploads playlist back to START_DATE (1 quota unit per 50 videos, vs 100 for search),
+        then pick MAX_VIDEOS_PER_CREATOR, oldest-resolvable first: a call from 2 years ago can be
+        judged today, one from last month is almost always still pending."""
+        found, token = [], None
+        for _ in range(40):  # up to 2,000 uploads
             resp = self.youtube.playlistItems().list(
                 part="snippet,contentDetails", playlistId=uploads_playlist, maxResults=50, pageToken=token
             ).execute()
+            done = False
             for item in resp.get("items", []):
-                published = item["contentDetails"].get("videoPublishedAt") or item["snippet"]["publishedAt"]
-                if date.fromisoformat(published[:10]) < START_DATE:
-                    return videos
+                published = (item["contentDetails"].get("videoPublishedAt") or item["snippet"]["publishedAt"])[:10]
+                if date.fromisoformat(published) < START_DATE:
+                    done = True
+                    break
                 title = item["snippet"]["title"]
                 if "#short" in title.lower() or not TITLE_KEYWORDS.search(title):
                     continue
-                videos.append({"video_id": item["contentDetails"]["videoId"], "title": title,
-                               "published_at": published[:10]})
-                if len(videos) >= MAX_VIDEOS_PER_CREATOR:
-                    break
+                found.append({"video_id": item["contentDetails"]["videoId"], "title": title,
+                              "published_at": published})
             token = resp.get("nextPageToken")
-            if not token:
+            if done or not token:
                 break
-        return videos
+        cutoff = str(self.today - timedelta(days=365))
+        resolvable = [v for v in found if v["published_at"] <= cutoff]
+        recent = [v for v in found if v["published_at"] > cutoff]
+        # Spread picks evenly across the resolvable years, then add a few recent ones.
+        n_old = min(len(resolvable), max(MAX_VIDEOS_PER_CREATOR - 5, MAX_VIDEOS_PER_CREATOR * 4 // 5))
+        step = len(resolvable) / n_old if n_old else 1
+        picks = [resolvable[int(i * step)] for i in range(n_old)]
+        picks += recent[: MAX_VIDEOS_PER_CREATOR - len(picks)]
+        log(f"  {len(found)} market videos since {START_DATE}; checking {len(picks)} "
+            f"({len(picks) - len(recent[:MAX_VIDEOS_PER_CREATOR - n_old])} old enough to judge)")
+        return picks
 
     def get_transcript(self, video_id: str) -> Optional[List[Dict]]:
         try:
@@ -231,9 +243,11 @@ class Tracker:
         return preds
 
     def _call_gemini(self, prompt: str) -> Optional[Extraction]:
+        if self.quota_exhausted:
+            return None
         config = types.GenerateContentConfig(response_mime_type="application/json",
                                              response_schema=Extraction, temperature=0)
-        for attempt in range(4):
+        for attempt in range(6):
             wait = GEMINI_MIN_SECONDS_BETWEEN_CALLS - (time.time() - self._last_gemini_call)
             if wait > 0:
                 time.sleep(wait)
@@ -244,7 +258,16 @@ class Tracker:
                     return resp.parsed
                 return Extraction.model_validate_json(resp.text)
             except genai_errors.APIError as e:
-                if e.code in (429, 500, 503) and attempt < 3:
+                if e.code == 429 and "per day" in str(e).lower():
+                    if self.models:
+                        log(f"    Daily free quota used up for {self.model}; switching to {self.models[0]}")
+                        self.model = self.models.pop(0)
+                        continue
+                    self.quota_exhausted = True
+                    log("\n  ! Daily Gemini quota used up on every model. Finishing with what's done;"
+                        " rerun tomorrow and it continues where it stopped.\n")
+                    return None
+                if e.code in (429, 500, 503) and attempt < 5:
                     backoff = 20 * (attempt + 1)
                     log(f"    Gemini {e.code}, retrying in {backoff}s")
                     time.sleep(backoff)
@@ -279,15 +302,21 @@ class Tracker:
         if not channel:
             return None
         videos = self.list_candidate_videos(channel["uploads"])
-        log(f"  {len(videos)} candidate videos since {START_DATE}")
 
-        items = []
+        items, skipped = [], 0
         for v in videos:
-            log(f"  • {v['title'][:80]}")
+            cached = (CACHE_DIR / "extractions" / f"{v['video_id']}.json").exists()
+            if self.quota_exhausted and not cached:
+                skipped += 1
+                continue
+            log(f"  • {v['published_at']}  {v['title'][:70]}")
             transcript = self.get_transcript(v["video_id"])
             if not transcript:
                 continue
             preds = self.extract(v, transcript)
+            if preds is None:
+                skipped += 1
+                continue
             if not preds:
                 log("    - no falsifiable predictions")
                 continue
@@ -302,6 +331,8 @@ class Tracker:
                     "score": result,
                 })
 
+        if skipped:
+            log(f"  ({skipped} videos left for the next run)")
         items.sort(key=lambda x: x["video"]["published_at"], reverse=True)
         return {"creator_name": creator["name"], "channel_id": channel["id"],
                 "channel_url": f"https://www.youtube.com/channel/{channel['id']}",
