@@ -439,6 +439,7 @@
                         <div className="prediction-date">{fmtDate(video.published_at)}</div>
                     </div>
                     <blockquote className="prediction-claim">"{p.claim}"</blockquote>
+                    {p.conviction === 'hedged' && <div className="original-quote" style={{ fontStyle: 'normal', fontWeight: 600 }}>Hedged call (“could / might / likely”)</div>}
                     {p.quote && p.quote !== p.claim && <div className="original-quote">Said: “{p.quote}”</div>}
                     <div className="outcome-grid">
                         <div className="outcome-item">

@@ -49,7 +49,7 @@ MAX_TRANSCRIPT_CHARS = 120_000
 CREATORS_FILE = HERE / "creators.json"
 CACHE_DIR = HERE / "cache"
 OUTPUT_FILE = HERE.parent / "frontend" / "leaderboard_data.json"
-PROMPT_VERSION = "v2"  # bump when the prompt changes so cached extractions are redone
+PROMPT_VERSION = "v3"  # bump when the prompt changes so cached extractions are redone
 
 TITLE_KEYWORDS = re.compile(
     r"predict|forecast|will |crash|rally|bubble|collapse|correct|target|outlook|"
@@ -69,6 +69,7 @@ class Prediction(BaseModel):
     direction: Literal["up", "down", "target_above", "target_below"]
     target_value: Optional[float] = Field(None, description="Required for target_above/target_below, in the asset's own units")
     deadline: str = Field(description="YYYY-MM-DD by which the call should come true")
+    conviction: Literal["strong", "hedged"] = Field(description="strong = stated as what will happen; hedged = could/might/likely")
 
 
 class Extraction(BaseModel):
@@ -82,14 +83,18 @@ Video title: {title}
 Published: {published}
 Supported assets: {assets}, or STOCK (give a Yahoo Finance ticker; Indian stocks end in .NS).
 
-Include a prediction ONLY if it names a supported asset, a direction or price level,
-and a timeframe. Skip advice, hedged "could/might" musings, and anything vague.
+Extract every call about where a supported asset is heading: up, down, or to a level.
+Include hedged calls ("could fall 20%", "likely to rally") and mark them conviction="hedged".
+Include calls the creator makes in the title if the video argues for them.
+Skip only pure advice with no market direction (e.g. "do SIPs", "diversify") and past-tense commentary.
+"The market"/"Indian markets" means NIFTY50; "US markets" means SP500.
 Resolve deadlines relative to the publish date:
   "by year end" -> Dec 31 of that year; "next 12 months" -> publish date + 1 year;
-  "in 2026" -> 2026-12-31; "soon"/"short term" -> publish date + 90 days.
+  "in 2026" -> 2026-12-31; "2026-2027" -> 2027-12-31; "next 5 years" -> publish date + 5 years;
+  "soon"/"short term" -> publish date + 90 days; no timeframe given -> publish date + 1 year.
 Gold/silver are checked in USD/oz: if the creator gave a rupee price, use "up"/"down" instead of a target.
 USDINR means rupees per dollar (e.g. 100).
-Return at most 5 of the clearest predictions. An empty list is a valid answer.
+Return up to 8 predictions, clearest first. Return an empty list only if there is truly no market call.
 
 Transcript (lines start with [mm:ss]):
 {transcript}
@@ -206,17 +211,20 @@ class Tracker:
             return None  # not cached, so a rerun retries it
 
         video_length = transcript[-1]["start"] + 60
-        preds = []
+        preds, dropped = [], []
         for p in result.predictions:
             d = p.model_dump()
-            # Guardrails against hallucinated fields
+            # Guardrails against hallucinated fields (repair what we can, drop the rest)
             if not 0 <= d["timestamp_seconds"] <= video_length:
-                continue
+                d["timestamp_seconds"] = 0
             if d["direction"].startswith("target") and not d["target_value"]:
-                continue
+                d["direction"] = "up" if d["direction"] == "target_above" else "down"
             if d["asset"] == "STOCK" and not d["stock_ticker"]:
+                dropped.append("stock without ticker")
                 continue
             preds.append(d)
+        log(f"    ({len(transcript)} caption lines; Gemini found {len(result.predictions)}, kept {len(preds)}"
+            + (f"; dropped: {', '.join(dropped)}" if dropped else "") + ")")
 
         cache_file.write_text(json.dumps({"prompt_version": PROMPT_VERSION, "model": self.model,
                                           "predictions": preds}, indent=2, ensure_ascii=False), encoding="utf-8")
