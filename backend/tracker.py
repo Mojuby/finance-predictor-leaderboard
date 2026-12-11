@@ -150,7 +150,7 @@ class Tracker:
     # ------------------------------------------------------------- YouTube ---
     def resolve_channel(self, creator: Dict) -> Optional[Dict]:
         kwargs = {"id": creator["channel_id"]} if creator.get("channel_id") else {"forHandle": creator["handle"]}
-        resp = self.youtube.channels().list(part="snippet,contentDetails", **kwargs).execute()
+        resp = self.youtube.channels().list(part="snippet,contentDetails", **kwargs).execute(num_retries=5)
         items = resp.get("items", [])
         if not items:
             log(f"  ! Channel not found for {kwargs}. Fix it in creators.json.")
@@ -168,7 +168,7 @@ class Tracker:
         for _ in range(40):  # up to 2,000 uploads
             resp = self.youtube.playlistItems().list(
                 part="snippet,contentDetails", playlistId=uploads_playlist, maxResults=50, pageToken=token
-            ).execute()
+            ).execute(num_retries=5)
             done = False
             for item in resp.get("items", []):
                 published = (item["contentDetails"].get("videoPublishedAt") or item["snippet"]["publishedAt"])[:10]
@@ -196,16 +196,24 @@ class Tracker:
         return picks
 
     def get_transcript(self, video_id: str) -> Optional[List[Dict]]:
-        try:
-            fetched = self.transcripts.fetch(video_id, languages=["en", "en-IN", "hi"])
-            return [{"start": s.start, "text": s.text} for s in fetched]
-        except Exception as e:
-            reason = type(e).__name__
-            if reason in ("RequestBlocked", "IpBlocked"):
-                log("    ! YouTube is blocking transcript requests from this network. Run from a home connection.")
-            else:
-                log(f"    - No transcript ({reason})")
-            return None
+        for attempt in range(3):
+            try:
+                fetched = self.transcripts.fetch(video_id, languages=["en", "en-IN", "hi"])
+                return [{"start": s.start, "text": s.text} for s in fetched]
+            except (ConnectionError, OSError) as e:  # dropped connection: wait and retry
+                if attempt < 2:
+                    time.sleep(5 * (attempt + 1))
+                    continue
+                log(f"    - Network error fetching transcript ({type(e).__name__}); will retry next run")
+                return None
+            except Exception as e:
+                reason = type(e).__name__
+                if reason in ("RequestBlocked", "IpBlocked"):
+                    log("    ! YouTube is blocking transcript requests from this network. Run from a home connection.")
+                else:
+                    log(f"    - No transcript ({reason})")
+                return None
+        return None
 
     # -------------------------------------------------------------- Gemini ---
     def extract(self, video: Dict, transcript: List[Dict]) -> Optional[List[Dict]]:
@@ -340,7 +348,17 @@ class Tracker:
 
     def run(self) -> None:
         creators = json.loads(CREATORS_FILE.read_text(encoding="utf-8"))
-        results = [r for r in (self.process_creator(c) for c in creators) if r]
+        results = []
+        for c in creators:
+            try:
+                r = self.process_creator(c)
+            except Exception as e:
+                log(f"  ! Skipped {c['name']} this run ({type(e).__name__}: {e}). Rerun to retry; finished videos are cached.")
+                continue
+            if r:
+                results.append(r)
+        if not results:
+            sys.exit("Nothing processed, so the published leaderboard was left unchanged.")
         # Ranked creators first by score; those without enough resolved calls go last.
         results.sort(key=lambda r: (r["ranked"], r["average_score"] or 0), reverse=True)
 
