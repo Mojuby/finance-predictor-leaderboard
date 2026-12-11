@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prediction Tracker</title>
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;600;700;900&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --ink: #1a1a1a;
+            --paper: #faf9f6;
+            --accent: #d4423f;
+            --gold: #c9a961;
+            --silver: #8b8b8b;
+            --bronze: #cd7f32;
+            --blue: #2c5f7f;
+            --green: #2d5f3f;
+            --border: #d4d4d4;
+        }
+
+        body {
+            font-family: 'Crimson Pro', serif;
+            background: var(--paper);
+            color: var(--ink);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .grain {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            opacity: 0.035;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='2.5' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            z-index: 1000;
+        }
+
+        .masthead {
+            border-bottom: 4px double var(--ink);
+            padding: 2rem 0 1.5rem;
+            text-align: center;
+            background: linear-gradient(180deg, var(--paper) 0%, rgba(250,249,246,0.95) 100%);
+        }
+
+        .masthead-title {
+            font-size: 3.5rem;
+            font-weight: 900;
+            letter-spacing: -0.02em;
+            text-transform: uppercase;
+            line-height: 0.95;
+            margin-bottom: 0.5rem;
+        }
+
+        .masthead-subtitle {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.9rem;
+            font-weight: 600;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 0.5rem;
+        }
+
+        .masthead-date {
+            font-family: 'IBM Plex Mono', monospace;
+            font-size: 0.75rem;
+            color: #666;
+            letter-spacing: 0.05em;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+
+        .intro-section {
+            border-bottom: 2px solid var(--border);
+            padding-bottom: 2rem;
+            margin-bottom: 3rem;
+            max-width: 800px;
+        }
+
+        .intro-title {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        .intro-text {
+            font-size: 1.15rem;
+            color: #333;
+            line-height: 1.7;
+        }
+
+        .stats-bar {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+            padding: 2rem;
+            background: white;
+            border: 2px solid var(--border);
+            border-radius: 2px;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-value {
+            font-size: 2.5rem;
+            font-weight: 900;
+            color: var(--accent);
+            display: block;
+            line-height: 1;
+        }
+
+        .stat-label {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: #666;
+            margin-top: 0.5rem;
+        }
+
+        .leaderboard-section {
+            margin-bottom: 4rem;
+        }
+
+        .section-header {
+            font-size: 1.5rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 2rem;
+            padding-bottom: 0.75rem;
+            border-bottom: 3px solid var(--ink);
+        }
+
+        .creator-card {
+            background: white;
+            border: 2px solid var(--border);
+            margin-bottom: 1.5rem;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .creator-card:hover {
+            border-color: var(--ink);
+            box-shadow: 8px 8px 0 rgba(0,0,0,0.1);
+            transform: translate(-2px, -2px);
+        }
+
+        .card-header {
+            display: grid;
+            grid-template-columns: auto 1fr auto;
+            gap: 1.5rem;
+            padding: 1.5rem;
+            align-items: center;
+            cursor: pointer;
+            background: linear-gradient(90deg, rgba(250,249,246,1) 0%, rgba(255,255,255,1) 100%);
+        }
+
+        .rank-badge {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.75rem;
+            font-weight: 900;
+            border: 3px solid var(--ink);
+            background: white;
+        }
+
+        .rank-badge.gold { background: var(--gold); color: white; border-color: var(--gold); }
+        .rank-badge.silver { background: var(--silver); color: white; border-color: var(--silver); }
+        .rank-badge.bronze { background: var(--bronze); color: white; border-color: var(--bronze); }
+
+        .creator-info {
+            flex: 1;
+        }
+
+        .creator-name {
+            font-size: 1.75rem;
+            font-weight: 700;
+            margin-bottom: 0.25rem;
+            line-height: 1.2;
+        }
+
+        .creator-stats {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.85rem;
+            color: #666;
+            font-weight: 500;
+        }
+
+        .score-display {
+            text-align: center;
+            padding: 1rem;
+            background: var(--ink);
+            color: white;
+            min-width: 120px;
+        }
+
+        .score-value {
+            font-size: 2.5rem;
+            font-weight: 900;
+            line-height: 1;
+            display: block;
+        }
+
+        .score-label {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.65rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-top: 0.25rem;
+            opacity: 0.8;
+        }
+
+        .predictions-container {
+            padding: 2rem;
+            border-top: 2px solid var(--border);
+            background: #fafafa;
+            display: none;
+        }
+
+        .predictions-container.expanded {
+            display: block;
+            animation: slideDown 0.3s ease;
+        }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                max-height: 0;
+            }
+            to {
+                opacity: 1;
+                max-height: 2000px;
+            }
+        }
+
+        .prediction-item {
+            background: white;
+            border-left: 4px solid var(--border);
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            position: relative;
+        }
+
+        .prediction-item.accurate { border-left-color: var(--green); }
+        .prediction-item.partial { border-left-color: var(--gold); }
+        .prediction-item.inaccurate { border-left-color: var(--accent); }
+
+        .prediction-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: start;
+            margin-bottom: 1rem;
+            gap: 1rem;
+        }
+
+        .video-title {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--blue);
+            flex: 1;
+        }
+
+        .prediction-date {
+            font-family: 'IBM Plex Mono', monospace;
+            font-size: 0.75rem;
+            color: #666;
+            white-space: nowrap;
+        }
+
+        .prediction-claim {
+            font-size: 1.05rem;
+            font-style: italic;
+            margin: 1rem 0;
+            padding: 1rem;
+            background: rgba(250,249,246,0.5);
+            border-left: 3px solid var(--ink);
+        }
+
+        .outcome-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin-top: 1rem;
+            padding-top: 1rem;
+            border-top: 1px solid var(--border);
+        }
+
+        .outcome-item {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .outcome-label {
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: #666;
+            margin-bottom: 0.25rem;
+        }
+
+        .outcome-value {
+            font-size: 1.1rem;
+            font-weight: 600;
+            font-family: 'IBM Plex Mono', monospace;
+        }
+
+        .accuracy-badge {
+            display: inline-block;
+            padding: 0.5rem 1rem;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            border-radius: 2px;
+            margin-top: 0.5rem;
+        }
+
+        .accuracy-badge.high { background: var(--green); color: white; }
+        .accuracy-badge.medium { background: var(--gold); color: white; }
+        .accuracy-badge.low { background: var(--accent); color: white; }
+        .accuracy-badge.neutral { background: #8a8a8a; color: white; }
+        .prediction-item.neutral { border-left-color: #8a8a8a; }
+        .video-title a { color: inherit; text-decoration: none; }
+        .video-title a:hover { text-decoration: underline; }
+        .ts-link { font-family: 'IBM Plex Mono', monospace; font-size: 0.8rem; color: var(--accent); margin-left: 0.5rem; }
+        .original-quote { font-size: 0.85rem; color: #777; font-style: italic; margin-top: 0.4rem; }
+        .empty-state { padding: 3rem 1rem; text-align: center; font-family: 'Inter', sans-serif; color: #666; line-height: 1.6; }
+
+        .expand-icon {
+            transition: transform 0.3s ease;
+        }
+
+        .expand-icon.rotated {
+            transform: rotate(180deg);
+        }
+
+        .footer {
+            text-align: center;
+            padding: 3rem 2rem;
+            border-top: 2px solid var(--border);
+            font-family: 'Inter', sans-serif;
+            font-size: 0.85rem;
+            color: #666;
+        }
+
+        .methodology-link {
+            display: inline-block;
+            margin-top: 1rem;
+            color: var(--blue);
+            text-decoration: none;
+            font-weight: 600;
+            border-bottom: 2px solid transparent;
+            transition: border-color 0.2s;
+        }
+
+        .methodology-link:hover {
+            border-bottom-color: var(--blue);
+        }
+
+        @media (max-width: 768px) {
+            .masthead-title {
+                font-size: 2rem;
+            }
+
+            .card-header {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .rank-badge {
+                margin: 0 auto;
+            }
+
+            .outcome-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="grain"></div>
+    <div id="root"></div>
+
+    <script type="text/babel">
+        const { useState, useEffect } = React;
+        const fmtDate = (d) => d ? new Date(d).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }) : '—';
+        const num = (v) => v === null || v === undefined ? '—' : Number(v).toLocaleString('en-US', { maximumFractionDigits: 2 });
+        const scoreClass = (s) => s.status !== 'scored' ? 'neutral' : s.score >= 75 ? 'high' : s.score >= 50 ? 'medium' : 'low';
+        const itemClass = (s) => s.status !== 'scored' ? 'neutral' : s.score >= 75 ? 'accurate' : s.score >= 50 ? 'partial' : 'inaccurate';
+        const rankClass = (i) => ['gold', 'silver', 'bronze'][i] || '';
+
+        function describeCall(p) {
+            const asset = p.asset === 'STOCK' ? p.stock_ticker : p.asset.replace('_', ' ');
+            if (p.direction === 'up') return `${asset} higher by ${fmtDate(p.deadline)}`;
+            if (p.direction === 'down') return `${asset} lower by ${fmtDate(p.deadline)}`;
+            const op = p.direction === 'target_above' ? '≥' : '≤';
+            return `${asset} ${op} ${num(p.target_value)} by ${fmtDate(p.deadline)}`;
+        }
+
+        function PredictionCard({ item }) {
+            const { video, prediction: p, score: s } = item;
+            return (
+                <div className={`prediction-item ${itemClass(s)}`}>
+                    <div className="prediction-header">
+                        <div className="video-title">
+                            <a href={video.url} target="_blank" rel="noopener noreferrer">📺 {video.title}</a>
+                            <a className="ts-link" href={video.url} target="_blank" rel="noopener noreferrer">▶ {p.timestamp}</a>
+                        </div>
+                        <div className="prediction-date">{fmtDate(video.published_at)}</div>
+                    </div>
+                    <blockquote className="prediction-claim">"{p.claim}"</blockquote>
+                    {p.quote && p.quote !== p.claim && <div className="original-quote">Said: “{p.quote}”</div>}
+                    <div className="outcome-grid">
+                        <div className="outcome-item">
+                            <div className="outcome-label">The call</div>
+                            <div className="outcome-value">{describeCall(p)}</div>
+                        </div>
+                        <div className="outcome-item">
+                            <div className="outcome-label">What happened</div>
+                            <div className="outcome-value">
+                                {s.status === 'scored' ? `${num(s.start_value)} → ${num(s.end_value)} (${s.change_pct > 0 ? '+' : ''}${s.change_pct}%)` : '—'}
+                            </div>
+                        </div>
+                    </div>
+                    <div style={{ marginTop: '1rem' }}>
+                        <span className={`accuracy-badge ${scoreClass(s)}`}>
+                            {s.verdict}{s.status === 'scored' ? ` (${s.score}/100)` : ''}
+                        </span>
+                        <p style={{ marginTop: '0.75rem', fontSize: '0.9rem', color: '#666', fontFamily: 'Inter, sans-serif' }}>
+                            {s.explanation}
+                        </p>
+                    </div>
+                </div>
+            );
+        }
+
+        function App() {
+            const [data, setData] = useState(null);
+            const [error, setError] = useState(false);
+            const [expanded, setExpanded] = useState(null);
+            const [showAll, setShowAll] = useState({});
+
+            useEffect(() => {
+                fetch('./leaderboard_data.json', { cache: 'no-store' })
+                    .then(r => { if (!r.ok) throw new Error(); return r.json(); })
+                    .then(setData)
+                    .catch(() => setError(true));
+            }, []);
+
+            if (!data && !error) {
+                return <div className="empty-state" style={{ paddingTop: '40vh' }}>Loading…</div>;
+            }
+
+            const board = data?.leaderboard || [];
+            const totalResolved = board.reduce((a, c) => a + (c.resolved || 0), 0);
+            const totalCalls = board.reduce((a, c) => a + (c.predictions?.length || 0), 0);
+
+            return (
+                <div>
+                    <header className="masthead">
+                        <div className="masthead-subtitle">The Financial Forecast Ledger</div>
+                        <h1 className="masthead-title">Prediction Tracker</h1>
+                        <div className="masthead-date">
+                            {data?.generated_at ? `Updated ${fmtDate(data.generated_at)}` : 'Awaiting first data run'}
+                        </div>
+                    </header>
+
+                    <div className="container">
+                        <section className="intro-section">
+                            <h2 className="intro-title">Did the market calls come true?</h2>
+                            <p className="intro-text">
+                                We pull market predictions from finance YouTubers' videos, pin each one to the moment it was said,
+                                and check it against what prices actually did by the creator's own deadline.
+                                Calls whose deadline hasn't passed are marked pending and don't count yet.
+                            </p>
+                        </section>
+
+                        {board.length > 0 && (
+                            <div className="stats-bar">
+                                <div className="stat-item"><span className="stat-value">{board.length}</span><span className="stat-label">Creators</span></div>
+                                <div className="stat-item"><span className="stat-value">{totalCalls}</span><span className="stat-label">Calls found</span></div>
+                                <div className="stat-item"><span className="stat-value">{totalResolved}</span><span className="stat-label">Calls resolved</span></div>
+                            </div>
+                        )}
+
+                        <section className="leaderboard-section">
+                            <h2 className="section-header">Accuracy Rankings</h2>
+
+                            {(error || board.length === 0) && (
+                                <div className="empty-state">
+                                    No results published yet. The first data run hasn't been pushed.
+                                </div>
+                            )}
+
+                            {board.map((c, i) => {
+                                const list = showAll[i] ? c.predictions : c.predictions.slice(0, 6);
+                                return (
+                                    <div key={c.channel_id} className="creator-card">
+                                        <div className="card-header" onClick={() => setExpanded(expanded === i ? null : i)}>
+                                            <div className={`rank-badge ${c.ranked ? rankClass(i) : ''}`}>{c.ranked ? i + 1 : '–'}</div>
+                                            <div className="creator-info">
+                                                <h3 className="creator-name">{c.creator_name}</h3>
+                                                <div className="creator-stats">
+                                                    {c.resolved} resolved · {c.pending} pending · {c.unverifiable} unverifiable
+                                                    {!c.ranked && ' · not enough resolved calls to rank'}
+                                                </div>
+                                            </div>
+                                            <div className="score-display">
+                                                <span className="score-value">{c.average_score ?? '—'}</span>
+                                                <span className="score-label">Accuracy</span>
+                                            </div>
+                                        </div>
+                                        <div className={`predictions-container ${expanded === i ? 'expanded' : ''}`}>
+                                            <h4 style={{ marginBottom: '1.5rem', fontSize: '1.2rem', fontWeight: 700 }}>Prediction History</h4>
+                                            {c.predictions.length === 0 && <p className="empty-state">No falsifiable predictions found in the videos checked.</p>}
+                                            {list.map((item, j) => <PredictionCard key={j} item={item} />)}
+                                            {c.predictions.length > 6 && (
+                                                <div className="empty-state" style={{ padding: '1rem', cursor: 'pointer' }}
+                                                     onClick={() => setShowAll({ ...showAll, [i]: !showAll[i] })}>
+                                                    {showAll[i] ? 'Show fewer' : `Show all ${c.predictions.length} predictions`}
+                                                </div>
+                                            )}
+                                        </div>
+                                    </div>
+                                );
+                            })}
+                        </section>
+                    </div>
+
+                    <footer className="footer">
+                        <p><strong>Methodology:</strong> A language model ({data?.model || 'Gemini'}) extracts only calls with an asset,
+                            a direction or price level, and a timeframe. Scoring is plain arithmetic on Yahoo Finance closing prices:
+                            direction calls score 100 or 0; price targets score 100 if reached before the deadline, with partial credit
+                            for misses within 15%. Creators need at least 3 resolved calls to be ranked.</p>
+                        <p style={{ marginTop: '0.5rem' }}>Automated extraction can misread a video. Every entry links to the exact moment so you can check it yourself. Not investment advice.</p>
+                    </footer>
+                </div>
+            );
+        }
+
+        ReactDOM.createRoot(document.getElementById('root')).render(<App />);
+    </script>
+</body>
+</html>
