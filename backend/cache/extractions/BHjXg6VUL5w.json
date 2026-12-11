@@ -1,0 +1,28 @@
+{
+  "prompt_version": "v3",
+  "model": "gemini-3.5-flash-lite",
+  "predictions": [
+    {
+      "quote": "I believe that Nifty will break out above 26,000 it will break about above 26,300 also and once it break breaks out once it sustains we will see a nice rally.",
+      "claim": "Nifty50 will break out above 26,300.",
+      "timestamp_seconds": 0,
+      "asset": "NIFTY50",
+      "stock_ticker": null,
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2027-12-31",
+      "conviction": "strong"
+    },
+    {
+      "quote": "I am to pro bullish pro positive that yes it will break out only on the upper side.",
+      "claim": "Nifty50 will break out on the upper side.",
+      "timestamp_seconds": 0,
+      "asset": "NIFTY50",
+      "stock_ticker": null,
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2027-12-31",
+      "conviction": "strong"
+    }
+  ]
+}

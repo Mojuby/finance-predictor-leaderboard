@@ -1,0 +1,17 @@
+{
+  "prompt_version": "v3",
+  "model": "gemini-3.5-flash-lite",
+  "predictions": [
+    {
+      "quote": "management has tied up with banks like PNB so that they can fuel the growth in the loan book with good amount of fund inflows as well.",
+      "claim": "REC will successfully fuel its loan book growth through tie-ups with banks like PNB.",
+      "timestamp_seconds": 0,
+      "asset": "STOCK",
+      "stock_ticker": "RECLTD.NS",
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2024-10-27",
+      "conviction": "hedged"
+    }
+  ]
+}

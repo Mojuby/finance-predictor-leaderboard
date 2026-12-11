@@ -1,0 +1,17 @@
+{
+  "prompt_version": "v3",
+  "model": "gemini-3.5-flash-lite",
+  "predictions": [
+    {
+      "quote": "मेरा ये विश्वास है कि ये आगे जाके बहुत वैल्युएबल होंगे ऊपर नीचे चलता रहता है मैं इसको देखा भी नहीं हूं",
+      "claim": "Bitcoin, Ethereum, and Solana will be very valuable in the future.",
+      "timestamp_seconds": 0,
+      "asset": "BITCOIN",
+      "stock_ticker": null,
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2024-08-19",
+      "conviction": "hedged"
+    }
+  ]
+}

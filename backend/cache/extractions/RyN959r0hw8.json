@@ -1,0 +1,39 @@
+{
+  "prompt_version": "v3",
+  "model": "gemini-3.6-flash",
+  "predictions": [
+    {
+      "quote": "people in India who invest they are going to become rich... stock market alltime High... this trend is it going to change the short answer is no this trend is not going to change",
+      "claim": "The Indian stock market will continue to rise.",
+      "timestamp_seconds": 1026,
+      "asset": "NIFTY50",
+      "stock_ticker": null,
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2025-04-22",
+      "conviction": "strong"
+    },
+    {
+      "quote": "gold alltime High... this trend is it going to change the short answer is no this trend is not going to change",
+      "claim": "Gold prices will continue to trend upwards.",
+      "timestamp_seconds": 1031,
+      "asset": "GOLD",
+      "stock_ticker": null,
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2025-04-22",
+      "conviction": "strong"
+    },
+    {
+      "quote": "crypto Bitcoin alltime high... this trend is it going to change the short answer is no this trend is not going to change",
+      "claim": "Bitcoin will continue its upward price trend.",
+      "timestamp_seconds": 1036,
+      "asset": "BITCOIN",
+      "stock_ticker": null,
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2025-04-22",
+      "conviction": "strong"
+    }
+  ]
+}

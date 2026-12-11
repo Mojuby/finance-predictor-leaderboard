@@ -1,0 +1,50 @@
+{
+  "prompt_version": "v3",
+  "model": "gemini-3.6-flash",
+  "predictions": [
+    {
+      "quote": "over the next three to six months we can expect the market to go between 640 and 750 okay. So this is the range on QQQ that I am anticipating",
+      "claim": "QQQ (NASDAQ ETF) is expected to trade between 640 and 750 over the next 3 to 6 months.",
+      "timestamp_seconds": 451,
+      "asset": "NASDAQ",
+      "stock_ticker": null,
+      "direction": "up",
+      "target_value": 750.0,
+      "deadline": "2027-05-05",
+      "conviction": "hedged"
+    },
+    {
+      "quote": "the resistance point for the Indian market is somewhere here right whatever like 26 500 okay so 26 500 is the absolute peak right of the Indian market. Now can it go back to this? Of course.",
+      "claim": "NIFTY50 can rally back to its peak of 26,500 over the next few months.",
+      "timestamp_seconds": 593,
+      "asset": "NIFTY50",
+      "stock_ticker": null,
+      "direction": "target_above",
+      "target_value": 26500.0,
+      "deadline": "2027-05-05",
+      "conviction": "hedged"
+    },
+    {
+      "quote": "So this premium is going to decline because Donald Trump cannot run like war agendas and all that stuff. So oil prices are going to stabilize.",
+      "claim": "Crude oil premiums and prices will decline and stabilize.",
+      "timestamp_seconds": 791,
+      "asset": "CRUDE_OIL",
+      "stock_ticker": null,
+      "direction": "down",
+      "target_value": null,
+      "deadline": "2027-02-03",
+      "conviction": "strong"
+    },
+    {
+      "quote": "And I think now time has finally come when Indian equities are likely to do okay. Right. And at least give a mid tier swing right here.",
+      "claim": "Indian equities (NIFTY50) are likely to move upward in a mid-tier swing.",
+      "timestamp_seconds": 825,
+      "asset": "NIFTY50",
+      "stock_ticker": null,
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2027-02-03",
+      "conviction": "hedged"
+    }
+  ]
+}

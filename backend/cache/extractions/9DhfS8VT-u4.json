@@ -1,0 +1,28 @@
+{
+  "prompt_version": "v3",
+  "model": "gemini-3.6-flash",
+  "predictions": [
+    {
+      "quote": "one day this Nifty is going to move up quite aggressively and that will be called as a breakout phase for Nifty... according to me yes we are very close to that breakout phase now",
+      "claim": "Nifty 50 is close to an aggressive upside breakout in the short term.",
+      "timestamp_seconds": 191,
+      "asset": "NIFTY50",
+      "stock_ticker": null,
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2022-11-26",
+      "conviction": "hedged"
+    },
+    {
+      "quote": "They might come down at least in the short term that is again my assumption that these companies might correct a little bit in the short term",
+      "claim": "HDFC Bank stock might experience a small correction in the short term.",
+      "timestamp_seconds": 598,
+      "asset": "STOCK",
+      "stock_ticker": "HDFCBANK.NS",
+      "direction": "down",
+      "target_value": null,
+      "deadline": "2022-11-26",
+      "conviction": "hedged"
+    }
+  ]
+}

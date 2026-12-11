@@ -1,0 +1,39 @@
+{
+  "prompt_version": "v3",
+  "model": "gemini-3.6-flash",
+  "predictions": [
+    {
+      "quote": "this is a great time to be buying stocks in the US market and I will explain you systematically why. This is an amazing opportunity.",
+      "claim": "The US stock market is currently a great buying opportunity and will rise.",
+      "timestamp_seconds": 7,
+      "asset": "SP500",
+      "stock_ticker": null,
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2027-11-26",
+      "conviction": "strong"
+    },
+    {
+      "quote": "you are getting the stock like 30 40% cheap. So can it double from here? Yes, and it will double.",
+      "claim": "Meta stock will double from its current price levels.",
+      "timestamp_seconds": 386,
+      "asset": "STOCK",
+      "stock_ticker": "META",
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2027-11-26",
+      "conviction": "strong"
+    },
+    {
+      "quote": "TSMC is definitely at a fairly valued price and it is worth adding from here",
+      "claim": "TSMC stock is fairly valued and worth buying at current prices.",
+      "timestamp_seconds": 484,
+      "asset": "STOCK",
+      "stock_ticker": "TSM",
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2027-11-26",
+      "conviction": "hedged"
+    }
+  ]
+}

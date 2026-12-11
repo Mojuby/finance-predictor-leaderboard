@@ -1,0 +1,28 @@
+{
+  "prompt_version": "v3",
+  "model": "gemini-3.6-flash",
+  "predictions": [
+    {
+      "quote": "are we heading towards a crash right now the answer looks like a no",
+      "claim": "The Indian stock market is not heading towards a crash in the short term.",
+      "timestamp_seconds": 213,
+      "asset": "NIFTY50",
+      "stock_ticker": null,
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2025-12-01",
+      "conviction": "hedged"
+    },
+    {
+      "quote": "right now we are not in a crash. We are in a mature phase of a bull market. I would say generally speaking at least in the US",
+      "claim": "US stock markets are not in a crash and remain in a bull market phase.",
+      "timestamp_seconds": 686,
+      "asset": "SP500",
+      "stock_ticker": null,
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2026-09-02",
+      "conviction": "hedged"
+    }
+  ]
+}

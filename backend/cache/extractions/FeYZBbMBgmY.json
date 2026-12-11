@@ -1,0 +1,39 @@
+{
+  "prompt_version": "v3",
+  "model": "gemini-3.5-flash-lite",
+  "predictions": [
+    {
+      "quote": "मुझे लगता है कि स्टॉक मार्केट विल गो डाउन इन 2026।",
+      "claim": "The stock market will go down in 2026.",
+      "timestamp_seconds": 311,
+      "asset": "NIFTY50",
+      "stock_ticker": null,
+      "direction": "down",
+      "target_value": null,
+      "deadline": "2026-12-31",
+      "conviction": "hedged"
+    },
+    {
+      "quote": "गोल्ड प्राइस बिटकॉइन विल इंक्रीस एंड सेविंग्स रेट्स विल गो अप।",
+      "claim": "Gold prices and Bitcoin will increase by the end of 2026.",
+      "timestamp_seconds": 411,
+      "asset": "GOLD",
+      "stock_ticker": null,
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2026-12-31",
+      "conviction": "strong"
+    },
+    {
+      "quote": "गोल्ड प्राइस बिटकॉइन विल इंक्रीस एंड सेविंग्स रेट्स विल गो अप।",
+      "claim": "Bitcoin prices will increase by the end of 2026.",
+      "timestamp_seconds": 411,
+      "asset": "BITCOIN",
+      "stock_ticker": null,
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2026-12-31",
+      "conviction": "strong"
+    }
+  ]
+}

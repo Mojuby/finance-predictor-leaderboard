@@ -1,4 +1,2574 @@
 {
-  "generated_at": null,
-  "leaderboard": []
+  "generated_at": "2026-12-11T20:29:35+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "period_start": "2022-01-01",
+  "leaderboard": [
+    {
+      "creator_name": "CA Rachana Ranade",
+      "channel_id": "UCe3qdG0A_gr-sEdat5y2twQ",
+      "channel_url": "https://www.youtube.com/channel/UCe3qdG0A_gr-sEdat5y2twQ",
+      "videos_checked": 25,
+      "average_score": 84.7,
+      "resolved": 17,
+      "pending": 11,
+      "unverifiable": 0,
+      "ranked": true,
+      "predictions": [
+        {
+          "video": {
+            "video_id": "BHjXg6VUL5w",
+            "title": "Fed Rate Hike, Gold & Silver Outlook | Why Wire Stocks Crashed? | CA Rachana Ranade",
+            "published_at": "2026-12-10",
+            "url": "https://www.youtube.com/watch?v=BHjXg6VUL5w&t=0s"
+          },
+          "prediction": {
+            "quote": "I believe that Nifty will break out above 26,000 it will break about above 26,300 also and once it break breaks out once it sustains we will see a nice rally.",
+            "claim": "Nifty50 will break out above 26,300.",
+            "timestamp_seconds": 0,
+            "asset": "NIFTY50",
+            "stock_ticker": null,
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2027-12-31",
+            "conviction": "strong",
+            "timestamp": "0:00",
+            "ticker": "^NSEI"
+          },
+          "score": {
+            "status": "pending",
+            "score": null,
+            "verdict": "Pending",
+            "explanation": "Deadline 2027-12-31 has not arrived yet"
+          }
+        },
+        {
+          "video": {
+            "video_id": "BHjXg6VUL5w",
+            "title": "Fed Rate Hike, Gold & Silver Outlook | Why Wire Stocks Crashed? | CA Rachana Ranade",
+            "published_at": "2026-12-10",
+            "url": "https://www.youtube.com/watch?v=BHjXg6VUL5w&t=0s"
+          },
+          "prediction": {
+            "quote": "I am to pro bullish pro positive that yes it will break out only on the upper side.",
+            "claim": "Nifty50 will break out on the upper side.",
+            "timestamp_seconds": 0,
+            "asset": "NIFTY50",
+            "stock_ticker": null,
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2027-12-31",
+            "conviction": "strong",
+            "timestamp": "0:00",
+            "ticker": "^NSEI"
+          },
+          "score": {
+            "status": "pending",
+            "score": null,
+            "verdict": "Pending",
+            "explanation": "Deadline 2027-12-31 has not arrived yet"
+          }
+        },
+        {
+          "video": {
+            "video_id": "ypk_id3Lt7s",
+            "title": "Why Defence Stocks are Rallying? | CA Rachana Ranade",
+            "published_at": "2026-12-03",
+            "url": "https://www.youtube.com/watch?v=ypk_id3Lt7s&t=412s"
+          },
+          "prediction": {
+            "quote": "I personally feel that it breaking at the upper end is way more possible",
+            "claim": "The Nifty India Defense Index will break out at the upper end of its VCP pattern.",
+            "timestamp_seconds": 412,
+            "asset": "STOCK",
+            "stock_ticker": "NIFTY-DEFENSE.NS",
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2027-12-03",
+            "conviction": "hedged",
+            "timestamp": "6:52",
+            "ticker": "NIFTY-DEFENSE.NS"
+          },
+          "score": {
+            "status": "pending",
+            "score": null,
+            "verdict": "Pending",
+            "explanation": "Deadline 2027-12-03 has not arrived yet"
+          }
+        },
+        {
+          "video": {
+            "video_id": "ypk_id3Lt7s",
+            "title": "Why Defence Stocks are Rallying? | CA Rachana Ranade",
+            "published_at": "2026-12-03",
+            "url": "https://www.youtube.com/watch?v=ypk_id3Lt7s&t=0s"
+          },
+          "prediction": {
+            "quote": "Even if the market cools off a little bit, that will be like a healthy correction before we start the northward journey again.",
+            "claim": "NIFTY50 will resume its northward journey after a healthy correction.",
+            "timestamp_seconds": 0,
+            "asset": "NIFTY50",
+            "stock_ticker": null,
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2027-12-03",
+            "conviction": "hedged",
+            "timestamp": "0:00",
+            "ticker": "^NSEI"
+          },
+          "score": {
+            "status": "pending",
+            "score": null,
+            "verdict": "Pending",
+            "explanation": "Deadline 2027-12-03 has not arrived yet"
+          }
+        },
+        {
+          "video": {
+            "video_id": "WGc49i6zITc",
+            "title": "Diwali Special LIVE 🔴 | Stock Market Courses Discounts | Last 3 Hours | CA Rachana Ranade",
+            "published_at": "2026-11-12",
+            "url": "https://www.youtube.com/watch?v=WGc49i6zITc&t=62s"
+          },
+          "prediction": {
+            "quote": "26,000 before end of 2026. [snorts] And it looks like that may turn out to be true.",
+            "claim": "NIFTY50 will reach 26,000 before the end of 2026.",
+            "timestamp_seconds": 62,
+            "asset": "NIFTY50",
+            "stock_ticker": null,
+            "direction": "target_above",
+            "target_value": 26000.0,
+            "deadline": "2026-12-31",
+            "conviction": "strong",
+            "timestamp": "1:02",
+            "ticker": "^NSEI"
+          },
+          "score": {
+            "status": "pending",
+            "score": null,
+            "verdict": "Pending",
+            "explanation": "Deadline 2026-12-31 has not arrived yet"
+          }
+        },
+        {
+          "video": {
+            "video_id": "WGc49i6zITc",
+            "title": "Diwali Special LIVE 🔴 | Stock Market Courses Discounts | Last 3 Hours | CA Rachana Ranade",
+            "published_at": "2026-11-12",
+            "url": "https://www.youtube.com/watch?v=WGc49i6zITc&t=1838s"
+          },
+          "prediction": {
+            "quote": "given the current situation, there are great chances that the war may not aggravate... and because of that, Brent crude is falling.",
+            "claim": "Crude oil is going down due to easing war concerns.",
+            "timestamp_seconds": 1838,
+            "asset": "CRUDE_OIL",
+            "stock_ticker": null,
+            "direction": "down",
+            "target_value": null,
+            "deadline": "2027-11-12",
+            "conviction": "hedged",
+            "timestamp": "30:38",
+            "ticker": "CL=F"
+          },
+          "score": {
+            "status": "pending",
+            "score": null,
+            "verdict": "Pending",
+            "explanation": "Deadline 2027-11-12 has not arrived yet"
+          }
+        },
+        {
+          "video": {
+            "video_id": "WGc49i6zITc",
+            "title": "Diwali Special LIVE 🔴 | Stock Market Courses Discounts | Last 3 Hours | CA Rachana Ranade",
+            "published_at": "2026-11-12",
+            "url": "https://www.youtube.com/watch?v=WGc49i6zITc&t=2024s"
+          },
+          "prediction": {
+            "quote": "FIIs again start pulling money into this stock, you know, what can happen. So I believe that this is very important. It's a liquidity driven rally right now that you can see.",
+            "claim": "HDFC Bank stock will go up due to FII inflows in a liquidity-driven rally.",
+            "timestamp_seconds": 2024,
+            "asset": "STOCK",
+            "stock_ticker": "HDFCBANK.NS",
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2027-11-12",
+            "conviction": "hedged",
+            "timestamp": "33:44",
+            "ticker": "HDFCBANK.NS"
+          },
+          "score": {
+            "status": "pending",
+            "score": null,
+            "verdict": "Pending",
+            "explanation": "Deadline 2027-11-12 has not arrived yet"
+          }
+        },
+        {
+          "video": {
+            "video_id": "F8bKtLLZAqc",
+            "title": "NIFTY at 25000. What Next? | Sectors to watch | CA Rachana Ranade",
+            "published_at": "2025-05-15",
+            "url": "https://www.youtube.com/watch?v=F8bKtLLZAqc&t=939s"
+          },
+          "prediction": {
+            "quote": "once 25200 is taken out I feel we should go to all time higher",
+            "claim": "NIFTY50 will go to all-time highs once it crosses 25,200",
+            "timestamp_seconds": 939,
+            "asset": "NIFTY50",
+            "stock_ticker": null,
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2026-05-15",
+            "conviction": "hedged",
+            "timestamp": "15:39",
+            "ticker": "^NSEI"
+          },
+          "score": {
+            "status": "scored",
+            "score": 0,
+            "verdict": "Wrong",
+            "explanation": "Called up; moved -5.7% (25,062.10 → 23,643.50) by 2026-05-15",
+            "start_value": 25062.1,
+            "end_value": 23643.5,
+            "high": 26328.55,
+            "low": 22331.4,
+            "change_pct": -5.66
+          }
+        },
+        {
+          "video": {
+            "video_id": "F8bKtLLZAqc",
+            "title": "NIFTY at 25000. What Next? | Sectors to watch | CA Rachana Ranade",
+            "published_at": "2025-05-15",
+            "url": "https://www.youtube.com/watch?v=F8bKtLLZAqc&t=3192s"
+          },
+          "prediction": {
+            "quote": "Nifty will touch 26k abब्सोलटली will why not",
+            "claim": "NIFTY50 will touch 26,000",
+            "timestamp_seconds": 3192,
+            "asset": "NIFTY50",
+            "stock_ticker": null,
+            "direction": "target_above",
+            "target_value": 26000.0,
+            "deadline": "2026-05-15",
+            "conviction": "strong",
+            "timestamp": "53:12",
+            "ticker": "^NSEI"
+          },
+          "score": {
+            "status": "scored",
+            "score": 100,
+            "verdict": "Hit target",
+            "explanation": "Target 26,000.00; best reached 26,328.55 before 2026-05-15 (closed at 23,643.50)",
+            "start_value": 25062.1,
+            "end_value": 23643.5,
+            "high": 26328.55,
+            "low": 22331.4,
+            "change_pct": -5.66
+          }
+        },
+        {
+          "video": {
+            "video_id": "F8bKtLLZAqc",
+            "title": "NIFTY at 25000. What Next? | Sectors to watch | CA Rachana Ranade",
+            "published_at": "2025-05-15",
+            "url": "https://www.youtube.com/watch?v=F8bKtLLZAqc&t=0s"
+          },
+          "prediction": {
+            "quote": "Defence theme for a long term of course I have talked about this as well. Still my stand is the same.",
+            "claim": "Defense sector stocks will go up over the long term",
+            "timestamp_seconds": 0,
+            "asset": "STOCK",
+            "stock_ticker": "HAL.NS",
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2030-05-15",
+            "conviction": "strong",
+            "timestamp": "0:00",
+            "ticker": "HAL.NS"
+          },
+          "score": {
+            "status": "pending",
+            "score": null,
+            "verdict": "Pending",
+            "explanation": "Deadline 2030-05-15 has not arrived yet"
+          }
+        },
+        {
+          "video": {
+            "video_id": "xOmgmoV80NM",
+            "title": "How to save tax in 2025? |  Tax Harvesting |  CA Rachana Ranade",
+            "published_at": "2025-03-19",
+            "url": "https://www.youtube.com/watch?v=xOmgmoV80NM&t=511s"
+          },
+          "prediction": {
+            "quote": "I am going to talk about my target of nifty in 2027",
+            "claim": "I will talk about my target for Nifty in 2027.",
+            "timestamp_seconds": 511,
+            "asset": "NIFTY50",
+            "stock_ticker": null,
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2027-12-31",
+            "conviction": "strong",
+            "timestamp": "8:31",
+            "ticker": "^NSEI"
+          },
+          "score": {
+            "status": "pending",
+            "score": null,
+            "verdict": "Pending",
+            "explanation": "Deadline 2027-12-31 has not arrived yet"
+          }
+        },
+        {
+          "video": {
+            "video_id": "Rj4f-pFcg7s",
+            "title": "Why did NIFTY fall today? | Market RoundUp | CA Rachana Ranade",
+            "published_at": "2024-11-28",
+            "url": "https://www.youtube.com/watch?v=Rj4f-pFcg7s&t=2105s"
+          },
+          "prediction": {
+            "quote": "I I don't feel that the pain will be more than 5 to 6 months. Higher and higher and 5 to 6 months. Uh 3 4 months should be okayish. Post which we should see some sort of, you know, strength coming back in the market.",
+            "claim": "The current market correction will last no more than 5 to 6 months before strength returns.",
+            "timestamp_seconds": 2105,
+            "asset": "NIFTY50",
+            "stock_ticker": null,
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2025-05-28",
+            "conviction": "hedged",
+            "timestamp": "35:05",
+            "ticker": "^NSEI"
+          },
+          "score": {
+            "status": "scored",
+            "score": 100,
+            "verdict": "Correct",
+            "explanation": "Called up; moved +3.5% (23,914.15 → 24,752.45) by 2025-05-28",
+            "start_value": 23914.15,
+            "end_value": 24752.45,
+            "high": 25062.1,
+            "low": 22082.65,
+            "change_pct": 3.51
+          }
+        },
+        {
+          "video": {
+            "video_id": "NnbC375upf8",
+            "title": "Buy the DIP or Wait? | Nifty Correction Analysis | CA Rachana Ranade",
+            "published_at": "2024-10-03",
+            "url": "https://www.youtube.com/watch?v=NnbC375upf8&t=894s"
+          },
+          "prediction": {
+            "quote": "all in all what I can say is 25,000 ideally should act as a very strong support",
+            "claim": "NIFTY50 will find strong support around the 25,000 level.",
+            "timestamp_seconds": 894,
+            "asset": "NIFTY50",
+            "stock_ticker": null,
+            "direction": "target_above",
+            "target_value": 25000.0,
+            "deadline": "2024-12-31",
+            "conviction": "hedged",
+            "timestamp": "14:54",
+            "ticker": "^NSEI"
+          },
+          "score": {
+            "status": "scored",
+            "score": 100,
+            "verdict": "Hit target",
+            "explanation": "Target 25,000.00; best reached 25,250.10 before 2024-12-31 (closed at 23,644.80)",
+            "start_value": 25250.1,
+            "end_value": 23644.8,
+            "high": 25250.1,
+            "low": 23349.9,
+            "change_pct": -6.36
+          }
+        },
+        {
+          "video": {
+            "video_id": "NnbC375upf8",
+            "title": "Buy the DIP or Wait? | Nifty Correction Analysis | CA Rachana Ranade",
+            "published_at": "2024-10-03",
+            "url": "https://www.youtube.com/watch?v=NnbC375upf8&t=929s"
+          },
+          "prediction": {
+            "quote": "just in case if it breaks then the next level to look out for will be 24,750",
+            "claim": "If NIFTY50 breaks 25,000, the next support level will be 24,750.",
+            "timestamp_seconds": 929,
+            "asset": "NIFTY50",
+            "stock_ticker": null,
+            "direction": "target_below",
+            "target_value": 24750.0,
+            "deadline": "2024-12-31",
+            "conviction": "hedged",
+            "timestamp": "15:29",
+            "ticker": "^NSEI"
+          },
+          "score": {
+            "status": "scored",
+            "score": 100,
+            "verdict": "Hit target",
+            "explanation": "Target 24,750.00; best reached 23,349.90 before 2024-12-31 (closed at 23,644.80)",
+            "start_value": 25250.1,
+            "end_value": 23644.8,
+            "high": 25250.1,
+            "low": 23349.9,
+            "change_pct": -6.36
+          }
+        },
+        {
+          "video": {
+            "video_id": "NnbC375upf8",
+            "title": "Buy the DIP or Wait? | Nifty Correction Analysis | CA Rachana Ranade",
+            "published_at": "2024-10-03",
+            "url": "https://www.youtube.com/watch?v=NnbC375upf8&t=815s"
+          },
+          "prediction": {
+            "quote": "could go up till this previous swing High also and previous swing high is around 81",
+            "claim": "Crude oil prices could rise to around 81.",
+            "timestamp_seconds": 815,
+            "asset": "CRUDE_OIL",
+            "stock_ticker": null,
+            "direction": "target_above",
+            "target_value": 81.0,
+            "deadline": "2025-01-01",
+            "conviction": "hedged",
+            "timestamp": "13:35",
+            "ticker": "CL=F"
+          },
+          "score": {
+            "status": "scored",
+            "score": 68,
+            "verdict": "Near miss",
+            "explanation": "Target 81.00; best reached 77.14 before 2025-01-01 (closed at 71.72)",
+            "start_value": 73.71,
+            "end_value": 71.72,
+            "high": 77.14,
+            "low": 67.02,
+            "change_pct": -2.7
+          }
+        },
+        {
+          "video": {
+            "video_id": "97iM8-UD96I",
+            "title": "Has the market factored in the win? | Markets at All Time High | What next? | CA Rachana Ranade",
+            "published_at": "2024-06-03",
+            "url": "https://www.youtube.com/watch?v=97iM8-UD96I&t=798s"
+          },
+          "prediction": {
+            "quote": "if it sustains above the R2 23,800 could be the next Target",
+            "claim": "Nifty 50 will reach the target of 23,800 if it sustains above R2",
+            "timestamp_seconds": 798,
+            "asset": "NIFTY50",
+            "stock_ticker": null,
+            "direction": "target_above",
+            "target_value": 23800.0,
+            "deadline": "2025-06-03",
+            "conviction": "hedged",
+            "timestamp": "13:18",
+            "ticker": "^NSEI"
+          },
+          "score": {
+            "status": "scored",
+            "score": 100,
+            "verdict": "Hit target",
+            "explanation": "Target 23,800.00; best reached 26,216.05 before 2025-06-03 (closed at 24,542.50)",
+            "start_value": 23263.9,
+            "end_value": 24542.5,
+            "high": 26216.05,
+            "low": 21884.5,
+            "change_pct": 5.5
+          }
+        },
+        {
+          "video": {
+            "video_id": "97iM8-UD96I",
+            "title": "Has the market factored in the win? | Markets at All Time High | What next? | CA Rachana Ranade",
+            "published_at": "2024-06-03",
+            "url": "https://www.youtube.com/watch?v=97iM8-UD96I&t=0s"
+          },
+          "prediction": {
+            "quote": "if BJP comes up with good majority I'm sure that the next five years are going to be very nice for the stock market",
+            "claim": "Nifty 50 will go up over the next 5 years if BJP gets a good majority",
+            "timestamp_seconds": 0,
+            "asset": "NIFTY50",
+            "stock_ticker": null,
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2029-06-03",
+            "conviction": "strong",
+            "timestamp": "0:00",
+            "ticker": "^NSEI"
+          },
+          "score": {
+            "status": "pending",
+            "score": null,
+            "verdict": "Pending",
+            "explanation": "Deadline 2029-06-03 has not arrived yet"
+          }
+        },
+        {
+          "video": {
+            "video_id": "97iM8-UD96I",
+            "title": "Has the market factored in the win? | Markets at All Time High | What next? | CA Rachana Ranade",
+            "published_at": "2024-06-03",
+            "url": "https://www.youtube.com/watch?v=97iM8-UD96I&t=0s"
+          },
+          "prediction": {
+            "quote": "if NDA actually goes beyond 400 I I definitely feel in that case we can see a fresh leg of rally in Nifty tomorrow and it can actually go closer to the 23,800 Mark",
+            "claim": "Nifty 50 will rally towards 23,800 if NDA wins more than 400 seats",
+            "timestamp_seconds": 0,
+            "asset": "NIFTY50",
+            "stock_ticker": null,
+            "direction": "target_above",
+            "target_value": 23800.0,
+            "deadline": "2024-06-04",
+            "conviction": "hedged",
+            "timestamp": "0:00",
+            "ticker": "^NSEI"
+          },
+          "score": {
+            "status": "scored",
+            "score": 85,
+            "verdict": "Near miss",
+            "explanation": "Target 23,800.00; best reached 23,263.90 before 2024-06-04 (closed at 21,884.50)",
+            "start_value": 23263.9,
+            "end_value": 21884.5,
+            "high": 23263.9,
+            "low": 21884.5,
+            "change_pct": -5.93
+          }
+        },
+        {
+          "video": {
+            "video_id": "Q0Qgwu1HeHI",
+            "title": "Why did markets crash today? |  CA Rachana Ranade",
+            "published_at": "2024-03-13",
+            "url": "https://www.youtube.com/watch?v=Q0Qgwu1HeHI&t=495s"
+          },
+          "prediction": {
+            "quote": "typically as per the rounding top pattern if this is broken then whatever is this height that can get duplicated right here and this could be a possible one with 21,400",
+            "claim": "NIFTY50 could fall to 21400 based on the rounding top pattern.",
+            "timestamp_seconds": 495,
+            "asset": "NIFTY50",
+            "stock_ticker": null,
+            "direction": "target_below",
+            "target_value": 21400.0,
+            "deadline": "2025-03-13",
+            "conviction": "hedged",
+            "timestamp": "8:15",
+            "ticker": "^NSEI"
+          },
+          "score": {
+            "status": "scored",
+            "score": 87,
+            "verdict": "Near miss",
+            "explanation": "Target 21,400.00; best reached 21,817.45 before 2025-03-13 (closed at 22,397.20)",
+            "start_value": 21997.7,
+            "end_value": 22397.2,
+            "high": 26216.05,
+            "low": 21817.45,
+            "change_pct": 1.82
+          }
+        },
+        {
+          "video": {
+            "video_id": "wF2t2KavoYw",
+            "title": "The rise and fall of Bandhan Bank | 2023 | CA Rachana Ranade",
+            "published_at": "2023-12-29",
+            "url": "https://www.youtube.com/watch?v=wF2t2KavoYw&t=0s"
+          },
+          "prediction": {
+            "quote": "if that is tackled by the management then I feel the stock can see some fresh air",
+            "claim": "Bandhan Bank stock will rise if the management tackles gross NPA numbers.",
+            "timestamp_seconds": 0,
+            "asset": "STOCK",
+            "stock_ticker": "BANDHANBNK.NS",
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2024-12-29",
+            "conviction": "hedged",
+            "timestamp": "0:00",
+            "ticker": "BANDHANBNK.NS"
+          },
+          "score": {
+            "status": "scored",
+            "score": 0,
+            "verdict": "Wrong",
+            "explanation": "Called up; moved -32.9% (235.35 → 157.97) by 2024-12-29",
+            "start_value": 235.35,
+            "end_value": 157.97,
+            "high": 254.27,
+            "low": 156.26,
+            "change_pct": -32.88
+          }
+        },
+        {
+          "video": {
+            "video_id": "gvXGDZpzbXw",
+            "title": "REC | Fundamental Analysis | Stock Updates 2023 | CA Rachana Ranade",
+            "published_at": "2023-10-27",
+            "url": "https://www.youtube.com/watch?v=gvXGDZpzbXw&t=0s"
+          },
+          "prediction": {
+            "quote": "management has tied up with banks like PNB so that they can fuel the growth in the loan book with good amount of fund inflows as well.",
+            "claim": "REC will successfully fuel its loan book growth through tie-ups with banks like PNB.",
+            "timestamp_seconds": 0,
+            "asset": "STOCK",
+            "stock_ticker": "RECLTD.NS",
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2024-10-27",
+            "conviction": "hedged",
+            "timestamp": "0:00",
+            "ticker": "RECLTD.NS"
+          },
+          "score": {
+            "status": "scored",
+            "score": 100,
+            "verdict": "Correct",
+            "explanation": "Called up; moved +93.0% (236.61 → 456.58) by 2024-10-27",
+            "start_value": 236.61,
+            "end_value": 456.58,
+            "high": 576.95,
+            "low": 236.61,
+            "change_pct": 92.97
+          }
+        },
+        {
+          "video": {
+            "video_id": "dhpyWUXy9UI",
+            "title": "Nifty All Time High Soon? | CA Rachana Ranade",
+            "published_at": "2023-06-08",
+            "url": "https://www.youtube.com/watch?v=dhpyWUXy9UI&t=717s"
+          },
+          "prediction": {
+            "quote": "Nifty is nowhere showing signs of bearishness could there be a minor pullback possible why not but will it lead to an absolute downturn I don't believe so",
+            "claim": "Nifty 50 will not experience an absolute downturn and its upward trajectory is intact.",
+            "timestamp_seconds": 717,
+            "asset": "NIFTY50",
+            "stock_ticker": null,
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2024-06-08",
+            "conviction": "hedged",
+            "timestamp": "11:57",
+            "ticker": "^NSEI"
+          },
+          "score": {
+            "status": "scored",
+            "score": 100,
+            "verdict": "Correct",
+            "explanation": "Called up; moved +25.0% (18,634.55 → 23,290.15) by 2024-06-08",
+            "start_value": 18634.55,
+            "end_value": 23290.15,
+            "high": 23290.15,
+            "low": 18563.4,
+            "change_pct": 24.98
+          }
+        },
+        {
+          "video": {
+            "video_id": "dhpyWUXy9UI",
+            "title": "Nifty All Time High Soon? | CA Rachana Ranade",
+            "published_at": "2023-06-08",
+            "url": "https://www.youtube.com/watch?v=dhpyWUXy9UI&t=997s"
+          },
+          "prediction": {
+            "quote": "once it breaks the all-time highs and once it sustains it is going to be really exciting there are great chances that it will just go beyond the all-time highs and that is what everyone is expecting",
+            "claim": "Nifty 50 will break and go beyond its all-time high values.",
+            "timestamp_seconds": 997,
+            "asset": "NIFTY50",
+            "stock_ticker": null,
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2024-06-08",
+            "conviction": "hedged",
+            "timestamp": "16:37",
+            "ticker": "^NSEI"
+          },
+          "score": {
+            "status": "scored",
+            "score": 100,
+            "verdict": "Correct",
+            "explanation": "Called up; moved +25.0% (18,634.55 → 23,290.15) by 2024-06-08",
+            "start_value": 18634.55,
+            "end_value": 23290.15,
+            "high": 23290.15,
+            "low": 18563.4,
+            "change_pct": 24.98
+          }
+        },
+        {
+          "video": {
+            "video_id": "dhpyWUXy9UI",
+            "title": "Nifty All Time High Soon? | CA Rachana Ranade",
+            "published_at": "2023-06-08",
+            "url": "https://www.youtube.com/watch?v=dhpyWUXy9UI&t=1134s"
+          },
+          "prediction": {
+            "quote": "I personally believe that the put side is way stronger than the call side and that is the reason why I feel that yes there are chances that Nifty might continue in the upward trajectory",
+            "claim": "Nifty 50 will continue in an upward trajectory.",
+            "timestamp_seconds": 1134,
+            "asset": "NIFTY50",
+            "stock_ticker": null,
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2024-06-08",
+            "conviction": "hedged",
+            "timestamp": "18:54",
+            "ticker": "^NSEI"
+          },
+          "score": {
+            "status": "scored",
+            "score": 100,
+            "verdict": "Correct",
+            "explanation": "Called up; moved +25.0% (18,634.55 → 23,290.15) by 2024-06-08",
+            "start_value": 18634.55,
+            "end_value": 23290.15,
+            "high": 23290.15,
+            "low": 18563.4,
+            "change_pct": 24.98
+          }
+        },
+        {
+          "video": {
+            "video_id": "dhpyWUXy9UI",
+            "title": "Nifty All Time High Soon? | CA Rachana Ranade",
+            "published_at": "2023-06-08",
+            "url": "https://www.youtube.com/watch?v=dhpyWUXy9UI&t=1128s"
+          },
+          "prediction": {
+            "quote": "my personal opinion is that stock may see some resistance around 800",
+            "claim": "Paytm stock will face strong resistance around the 800 level.",
+            "timestamp_seconds": 1128,
+            "asset": "STOCK",
+            "stock_ticker": "PAYTM.NS",
+            "direction": "target_below",
+            "target_value": 800.0,
+            "deadline": "2024-06-08",
+            "conviction": "hedged",
+            "timestamp": "18:48",
+            "ticker": "PAYTM.NS"
+          },
+          "score": {
+            "status": "scored",
+            "score": 100,
+            "verdict": "Hit target",
+            "explanation": "Target 800.00; best reached 317.15 before 2024-06-08 (closed at 381.30)",
+            "start_value": 772.0,
+            "end_value": 381.3,
+            "high": 987.65,
+            "low": 317.15,
+            "change_pct": -50.61
+          }
+        },
+        {
+          "video": {
+            "video_id": "wFu8HFyH0SM",
+            "title": "Can NIFTY touch 17500? | Bajaj Finance Up 31% | CA Rachana Ranade",
+            "published_at": "2022-07-28",
+            "url": "https://www.youtube.com/watch?v=wFu8HFyH0SM&t=1507s"
+          },
+          "prediction": {
+            "quote": "17500 could be the next one... 17529 is R2 is what we can see right now",
+            "claim": "NIFTY50 will reach a target of 17500",
+            "timestamp_seconds": 1507,
+            "asset": "NIFTY50",
+            "stock_ticker": null,
+            "direction": "target_above",
+            "target_value": 17500.0,
+            "deadline": "2023-07-28",
+            "conviction": "hedged",
+            "timestamp": "25:07",
+            "ticker": "^NSEI"
+          },
+          "score": {
+            "status": "scored",
+            "score": 100,
+            "verdict": "Hit target",
+            "explanation": "Target 17,500.00; best reached 19,979.15 before 2023-07-28 (closed at 19,646.05)",
+            "start_value": 16929.6,
+            "end_value": 19646.05,
+            "high": 19979.15,
+            "low": 16818.1,
+            "change_pct": 16.05
+          }
+        },
+        {
+          "video": {
+            "video_id": "wFu8HFyH0SM",
+            "title": "Can NIFTY touch 17500? | Bajaj Finance Up 31% | CA Rachana Ranade",
+            "published_at": "2022-07-28",
+            "url": "https://www.youtube.com/watch?v=wFu8HFyH0SM&t=0s"
+          },
+          "prediction": {
+            "quote": "2450 is achievable looking at the overall setup of this chart right now",
+            "claim": "Titan stock will reach 2450",
+            "timestamp_seconds": 0,
+            "asset": "STOCK",
+            "stock_ticker": "TITAN.NS",
+            "direction": "target_above",
+            "target_value": 2450.0,
+            "deadline": "2023-07-28",
+            "conviction": "hedged",
+            "timestamp": "0:00",
+            "ticker": "TITAN.NS"
+          },
+          "score": {
+            "status": "scored",
+            "score": 100,
+            "verdict": "Hit target",
+            "explanation": "Target 2,450.00; best reached 3,104.07 before 2023-07-28 (closed at 2,958.62)",
+            "start_value": 2305.0,
+            "end_value": 2958.62,
+            "high": 3104.07,
+            "low": 2278.78,
+            "change_pct": 28.36
+          }
+        },
+        {
+          "video": {
+            "video_id": "oPvFpeokkWQ",
+            "title": "Industry experts' analysis of Union Budget 2022 | CA Rachana Ranade",
+            "published_at": "2022-02-02",
+            "url": "https://www.youtube.com/watch?v=oPvFpeokkWQ&t=4803s"
+          },
+          "prediction": {
+            "quote": "and we are expecting that to go to 350 billion in five years",
+            "claim": "IT exports will grow to 350 billion in five years.",
+            "timestamp_seconds": 4803,
+            "asset": "STOCK",
+            "stock_ticker": "HAPPSTMND.NS",
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2027-02-02",
+            "conviction": "strong",
+            "timestamp": "1:20:03",
+            "ticker": "HAPPSTMND.NS"
+          },
+          "score": {
+            "status": "pending",
+            "score": null,
+            "verdict": "Pending",
+            "explanation": "Deadline 2027-02-02 has not arrived yet"
+          }
+        }
+      ]
+    },
+    {
+      "creator_name": "Akshat Shrivastava",
+      "channel_id": "UCqW8jxh4tH1Z1sWPbkGWL4g",
+      "channel_url": "https://www.youtube.com/channel/UCqW8jxh4tH1Z1sWPbkGWL4g",
+      "videos_checked": 25,
+      "average_score": 75.4,
+      "resolved": 33,
+      "pending": 15,
+      "unverifiable": 1,
+      "ranked": true,
+      "predictions": [
+        {
+          "video": {
+            "video_id": "GB9rg0Kgvpc",
+            "title": "We are moving to a world of 0 Recessions. Buy every dip you can! | Akshat Shrivastava",
+            "published_at": "2026-12-06",
+            "url": "https://www.youtube.com/watch?v=GB9rg0Kgvpc&t=528s"
+          },
+          "prediction": {
+            "quote": "And if you check my last video, I categorically said that this looks like a V-shaped recovery. I still believe it, right?",
+            "claim": "QQQ (NASDAQ) will see a V-shaped recovery from its recent correction.",
+            "timestamp_seconds": 528,
+            "asset": "NASDAQ",
+            "stock_ticker": null,
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2027-03-06",
+            "conviction": "strong",
+            "timestamp": "8:48",
+            "ticker": "^IXIC"
+          },
+          "score": {
+            "status": "pending",
+            "score": null,
+            "verdict": "Pending",
+            "explanation": "Deadline 2027-03-06 has not arrived yet"
+          }
+        },
+        {
+          "video": {
+            "video_id": "GB9rg0Kgvpc",
+            "title": "We are moving to a world of 0 Recessions. Buy every dip you can! | Akshat Shrivastava",
+            "published_at": "2026-12-06",
+            "url": "https://www.youtube.com/watch?v=GB9rg0Kgvpc&t=200s"
+          },
+          "prediction": {
+            "quote": "My belief is that hey, from we are sitting in 2026 and by 2030, if you put like 100 units of money here, by 2030 this will become 200 units of money... in this entire journey, we will be able to double our money in the next four, four and a half years. That's my estimate, okay?",
+            "claim": "The tech market will double your money between 2026 and 2030.",
+            "timestamp_seconds": 200,
+            "asset": "NASDAQ",
+            "stock_ticker": null,
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2030-12-31",
+            "conviction": "hedged",
+            "timestamp": "3:20",
+            "ticker": "^IXIC"
+          },
+          "score": {
+            "status": "pending",
+            "score": null,
+            "verdict": "Pending",
+            "explanation": "Deadline 2030-12-31 has not arrived yet"
+          }
+        },
+        {
+          "video": {
+            "video_id": "lCGW1FX7KTE",
+            "title": "2020 was a great buying opportunity. Next one is NOW...",
+            "published_at": "2026-11-26",
+            "url": "https://www.youtube.com/watch?v=lCGW1FX7KTE&t=7s"
+          },
+          "prediction": {
+            "quote": "this is a great time to be buying stocks in the US market and I will explain you systematically why. This is an amazing opportunity.",
+            "claim": "The US stock market is currently a great buying opportunity and will rise.",
+            "timestamp_seconds": 7,
+            "asset": "SP500",
+            "stock_ticker": null,
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2027-11-26",
+            "conviction": "strong",
+            "timestamp": "0:07",
+            "ticker": "^GSPC"
+          },
+          "score": {
+            "status": "pending",
+            "score": null,
+            "verdict": "Pending",
+            "explanation": "Deadline 2027-11-26 has not arrived yet"
+          }
+        },
+        {
+          "video": {
+            "video_id": "lCGW1FX7KTE",
+            "title": "2020 was a great buying opportunity. Next one is NOW...",
+            "published_at": "2026-11-26",
+            "url": "https://www.youtube.com/watch?v=lCGW1FX7KTE&t=386s"
+          },
+          "prediction": {
+            "quote": "you are getting the stock like 30 40% cheap. So can it double from here? Yes, and it will double.",
+            "claim": "Meta stock will double from its current price levels.",
+            "timestamp_seconds": 386,
+            "asset": "STOCK",
+            "stock_ticker": "META",
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2027-11-26",
+            "conviction": "strong",
+            "timestamp": "6:26",
+            "ticker": "META"
+          },
+          "score": {
+            "status": "pending",
+            "score": null,
+            "verdict": "Pending",
+            "explanation": "Deadline 2027-11-26 has not arrived yet"
+          }
+        },
+        {
+          "video": {
+            "video_id": "lCGW1FX7KTE",
+            "title": "2020 was a great buying opportunity. Next one is NOW...",
+            "published_at": "2026-11-26",
+            "url": "https://www.youtube.com/watch?v=lCGW1FX7KTE&t=484s"
+          },
+          "prediction": {
+            "quote": "TSMC is definitely at a fairly valued price and it is worth adding from here",
+            "claim": "TSMC stock is fairly valued and worth buying at current prices.",
+            "timestamp_seconds": 484,
+            "asset": "STOCK",
+            "stock_ticker": "TSM",
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2027-11-26",
+            "conviction": "hedged",
+            "timestamp": "8:04",
+            "ticker": "TSM"
+          },
+          "score": {
+            "status": "pending",
+            "score": null,
+            "verdict": "Pending",
+            "explanation": "Deadline 2027-11-26 has not arrived yet"
+          }
+        },
+        {
+          "video": {
+            "video_id": "oq5odXfokrM",
+            "title": "Great time for Indian Markets? (after Trump's loss) | Akshat Shrivastava",
+            "published_at": "2026-11-05",
+            "url": "https://www.youtube.com/watch?v=oq5odXfokrM&t=451s"
+          },
+          "prediction": {
+            "quote": "over the next three to six months we can expect the market to go between 640 and 750 okay. So this is the range on QQQ that I am anticipating",
+            "claim": "QQQ (NASDAQ ETF) is expected to trade between 640 and 750 over the next 3 to 6 months.",
+            "timestamp_seconds": 451,
+            "asset": "NASDAQ",
+            "stock_ticker": null,
+            "direction": "up",
+            "target_value": 750.0,
+            "deadline": "2027-05-05",
+            "conviction": "hedged",
+            "timestamp": "7:31",
+            "ticker": "^IXIC"
+          },
+          "score": {
+            "status": "pending",
+            "score": null,
+            "verdict": "Pending",
+            "explanation": "Deadline 2027-05-05 has not arrived yet"
+          }
+        },
+        {
+          "video": {
+            "video_id": "oq5odXfokrM",
+            "title": "Great time for Indian Markets? (after Trump's loss) | Akshat Shrivastava",
+            "published_at": "2026-11-05",
+            "url": "https://www.youtube.com/watch?v=oq5odXfokrM&t=593s"
+          },
+          "prediction": {
+            "quote": "the resistance point for the Indian market is somewhere here right whatever like 26 500 okay so 26 500 is the absolute peak right of the Indian market. Now can it go back to this? Of course.",
+            "claim": "NIFTY50 can rally back to its peak of 26,500 over the next few months.",
+            "timestamp_seconds": 593,
+            "asset": "NIFTY50",
+            "stock_ticker": null,
+            "direction": "target_above",
+            "target_value": 26500.0,
+            "deadline": "2027-05-05",
+            "conviction": "hedged",
+            "timestamp": "9:53",
+            "ticker": "^NSEI"
+          },
+          "score": {
+            "status": "pending",
+            "score": null,
+            "verdict": "Pending",
+            "explanation": "Deadline 2027-05-05 has not arrived yet"
+          }
+        },
+        {
+          "video": {
+            "video_id": "oq5odXfokrM",
+            "title": "Great time for Indian Markets? (after Trump's loss) | Akshat Shrivastava",
+            "published_at": "2026-11-05",
+            "url": "https://www.youtube.com/watch?v=oq5odXfokrM&t=791s"
+          },
+          "prediction": {
+            "quote": "So this premium is going to decline because Donald Trump cannot run like war agendas and all that stuff. So oil prices are going to stabilize.",
+            "claim": "Crude oil premiums and prices will decline and stabilize.",
+            "timestamp_seconds": 791,
+            "asset": "CRUDE_OIL",
+            "stock_ticker": null,
+            "direction": "down",
+            "target_value": null,
+            "deadline": "2027-02-03",
+            "conviction": "strong",
+            "timestamp": "13:11",
+            "ticker": "CL=F"
+          },
+          "score": {
+            "status": "pending",
+            "score": null,
+            "verdict": "Pending",
+            "explanation": "Deadline 2027-02-03 has not arrived yet"
+          }
+        },
+        {
+          "video": {
+            "video_id": "oq5odXfokrM",
+            "title": "Great time for Indian Markets? (after Trump's loss) | Akshat Shrivastava",
+            "published_at": "2026-11-05",
+            "url": "https://www.youtube.com/watch?v=oq5odXfokrM&t=825s"
+          },
+          "prediction": {
+            "quote": "And I think now time has finally come when Indian equities are likely to do okay. Right. And at least give a mid tier swing right here.",
+            "claim": "Indian equities (NIFTY50) are likely to move upward in a mid-tier swing.",
+            "timestamp_seconds": 825,
+            "asset": "NIFTY50",
+            "stock_ticker": null,
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2027-02-03",
+            "conviction": "hedged",
+            "timestamp": "13:45",
+            "ticker": "^NSEI"
+          },
+          "score": {
+            "status": "pending",
+            "score": null,
+            "verdict": "Pending",
+            "explanation": "Deadline 2027-02-03 has not arrived yet"
+          }
+        },
+        {
+          "video": {
+            "video_id": "XHxOA3PvTYQ",
+            "title": "Best time to SELL is 2026-2027 (this is what a 100 year old prediction says. Let's Analyze.",
+            "published_at": "2026-10-22",
+            "url": "https://www.youtube.com/watch?v=XHxOA3PvTYQ&t=28s"
+          },
+          "prediction": {
+            "quote": "Samuel Banner basically said that see boss, if you have own any assets, sell them in the year 1999, 2007, 2016, 2026, okay?",
+            "claim": "According to the Banner chart, investors should sell all assets in 2026.",
+            "timestamp_seconds": 28,
+            "asset": "SP500",
+            "stock_ticker": null,
+            "direction": "down",
+            "target_value": null,
+            "deadline": "2026-12-31",
+            "conviction": "strong",
+            "timestamp": "0:28",
+            "ticker": "^GSPC"
+          },
+          "score": {
+            "status": "pending",
+            "score": null,
+            "verdict": "Pending",
+            "explanation": "Deadline 2026-12-31 has not arrived yet"
+          }
+        },
+        {
+          "video": {
+            "video_id": "XHxOA3PvTYQ",
+            "title": "Best time to SELL is 2026-2027 (this is what a 100 year old prediction says. Let's Analyze.",
+            "published_at": "2026-10-22",
+            "url": "https://www.youtube.com/watch?v=XHxOA3PvTYQ&t=128s"
+          },
+          "prediction": {
+            "quote": "what he's saying in 2026 or regarding 2026 is that see boss, this is generally like a good year going, high prices are there and it is time to sell stocks.",
+            "claim": "It is time to sell stocks in 2026 as markets are at high prices.",
+            "timestamp_seconds": 128,
+            "asset": "SP500",
+            "stock_ticker": null,
+            "direction": "down",
+            "target_value": null,
+            "deadline": "2026-12-31",
+            "conviction": "strong",
+            "timestamp": "2:08",
+            "ticker": "^GSPC"
+          },
+          "score": {
+            "status": "pending",
+            "score": null,
+            "verdict": "Pending",
+            "explanation": "Deadline 2026-12-31 has not arrived yet"
+          }
+        },
+        {
+          "video": {
+            "video_id": "XHxOA3PvTYQ",
+            "title": "Best time to SELL is 2026-2027 (this is what a 100 year old prediction says. Let's Analyze.",
+            "published_at": "2026-10-22",
+            "url": "https://www.youtube.com/watch?v=XHxOA3PvTYQ&t=241s"
+          },
+          "prediction": {
+            "quote": "right now in the year 2026, we are witnessing very high inflation and this is unlikely to stop.",
+            "claim": "High inflation will continue throughout 2026 without stopping.",
+            "timestamp_seconds": 241,
+            "asset": "USDINR",
+            "stock_ticker": null,
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2026-12-31",
+            "conviction": "strong",
+            "timestamp": "4:01",
+            "ticker": "USDINR=X"
+          },
+          "score": {
+            "status": "pending",
+            "score": null,
+            "verdict": "Pending",
+            "explanation": "Deadline 2026-12-31 has not arrived yet"
+          }
+        },
+        {
+          "video": {
+            "video_id": "HJYoZl2XMS8",
+            "title": "I make 200K USD/year renting my stocks (using simple Options strategies) | Akshat Shrivastava",
+            "published_at": "2025-12-10",
+            "url": "https://www.youtube.com/watch?v=HJYoZl2XMS8&t=1345s"
+          },
+          "prediction": {
+            "quote": "Nvidia is a high quality company. The chances of it going from whatever like 190 all the way to 100 is close to zero. I would say it's not going to happen.",
+            "claim": "Nvidia stock is not expected to drop down to $100.",
+            "timestamp_seconds": 1345,
+            "asset": "STOCK",
+            "stock_ticker": "NVDA",
+            "direction": "target_above",
+            "target_value": 100.0,
+            "deadline": "2026-12-10",
+            "conviction": "strong",
+            "timestamp": "22:25",
+            "ticker": "NVDA"
+          },
+          "score": {
+            "status": "scored",
+            "score": 100,
+            "verdict": "Hit target",
+            "explanation": "Target 100.00; best reached 238.86 before 2026-12-10 (closed at 125.57)",
+            "start_value": 183.06,
+            "end_value": 125.57,
+            "high": 238.86,
+            "low": 125.33,
+            "change_pct": -31.4
+          }
+        },
+        {
+          "video": {
+            "video_id": "SS7h8TrXLDg",
+            "title": "Indian Stock Market: UNDERVALUED or in a Bubble? (5 Macro Indicators) | Akshat Shrivastava",
+            "published_at": "2025-09-02",
+            "url": "https://www.youtube.com/watch?v=SS7h8TrXLDg&t=213s"
+          },
+          "prediction": {
+            "quote": "are we heading towards a crash right now the answer looks like a no",
+            "claim": "The Indian stock market is not heading towards a crash in the short term.",
+            "timestamp_seconds": 213,
+            "asset": "NIFTY50",
+            "stock_ticker": null,
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2025-12-01",
+            "conviction": "hedged",
+            "timestamp": "3:33",
+            "ticker": "^NSEI"
+          },
+          "score": {
+            "status": "scored",
+            "score": 100,
+            "verdict": "Correct",
+            "explanation": "Called up; moved +6.5% (24,579.60 → 26,175.75) by 2025-12-01",
+            "start_value": 24579.6,
+            "end_value": 26175.75,
+            "high": 26215.55,
+            "low": 24579.6,
+            "change_pct": 6.49
+          }
+        },
+        {
+          "video": {
+            "video_id": "SS7h8TrXLDg",
+            "title": "Indian Stock Market: UNDERVALUED or in a Bubble? (5 Macro Indicators) | Akshat Shrivastava",
+            "published_at": "2025-09-02",
+            "url": "https://www.youtube.com/watch?v=SS7h8TrXLDg&t=686s"
+          },
+          "prediction": {
+            "quote": "right now we are not in a crash. We are in a mature phase of a bull market. I would say generally speaking at least in the US",
+            "claim": "US stock markets are not in a crash and remain in a bull market phase.",
+            "timestamp_seconds": 686,
+            "asset": "SP500",
+            "stock_ticker": null,
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2026-09-02",
+            "conviction": "hedged",
+            "timestamp": "11:26",
+            "ticker": "^GSPC"
+          },
+          "score": {
+            "status": "scored",
+            "score": 100,
+            "verdict": "Correct",
+            "explanation": "Called up; moved +19.5% (6,415.54 → 7,666.60) by 2026-09-02",
+            "start_value": 6415.54,
+            "end_value": 7666.6,
+            "high": 7798.99,
+            "low": 6343.72,
+            "change_pct": 19.5
+          }
+        },
+        {
+          "video": {
+            "video_id": "XYakKALUVH0",
+            "title": "M2 Money Supply is exploding! [Impact on Indian Stock, Bitcoin, US Tech, Gold] | Akshat Shrivastava",
+            "published_at": "2025-06-20",
+            "url": "https://www.youtube.com/watch?v=XYakKALUVH0&t=894s"
+          },
+          "prediction": {
+            "quote": "will Nifty50 go up? Yes it too will go up.",
+            "claim": "Nifty 50 will go up.",
+            "timestamp_seconds": 894,
+            "asset": "NIFTY50",
+            "stock_ticker": null,
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2026-06-20",
+            "conviction": "strong",
+            "timestamp": "14:54",
+            "ticker": "^NSEI"
+          },
+          "score": {
+            "status": "scored",
+            "score": 0,
+            "verdict": "Wrong",
+            "explanation": "Called up; moved -4.4% (25,112.40 → 24,013.10) by 2026-06-20",
+            "start_value": 25112.4,
+            "end_value": 24013.1,
+            "high": 26328.55,
+            "low": 22331.4,
+            "change_pct": -4.38
+          }
+        },
+        {
+          "video": {
+            "video_id": "XYakKALUVH0",
+            "title": "M2 Money Supply is exploding! [Impact on Indian Stock, Bitcoin, US Tech, Gold] | Akshat Shrivastava",
+            "published_at": "2025-06-20",
+            "url": "https://www.youtube.com/watch?v=XYakKALUVH0&t=690s"
+          },
+          "prediction": {
+            "quote": "if we consider US stocks, basically tech stocks are likely to do well.",
+            "claim": "US tech stocks (NASDAQ) are likely to perform well.",
+            "timestamp_seconds": 690,
+            "asset": "NASDAQ",
+            "stock_ticker": null,
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2026-06-20",
+            "conviction": "hedged",
+            "timestamp": "11:30",
+            "ticker": "^IXIC"
+          },
+          "score": {
+            "status": "scored",
+            "score": 100,
+            "verdict": "Correct",
+            "explanation": "Called up; moved +36.4% (19,447.41 → 26,517.93) by 2026-06-20",
+            "start_value": 19447.41,
+            "end_value": 26517.93,
+            "high": 27093.9,
+            "low": 19447.41,
+            "change_pct": 36.36
+          }
+        },
+        {
+          "video": {
+            "video_id": "XYakKALUVH0",
+            "title": "M2 Money Supply is exploding! [Impact on Indian Stock, Bitcoin, US Tech, Gold] | Akshat Shrivastava",
+            "published_at": "2025-06-20",
+            "url": "https://www.youtube.com/watch?v=XYakKALUVH0&t=878s"
+          },
+          "prediction": {
+            "quote": "which market is going to benefit fundamentally I think it is the US markets",
+            "claim": "The US stock market (S&P 500) will benefit fundamentally in 2025.",
+            "timestamp_seconds": 878,
+            "asset": "SP500",
+            "stock_ticker": null,
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2025-12-31",
+            "conviction": "hedged",
+            "timestamp": "14:38",
+            "ticker": "^GSPC"
+          },
+          "score": {
+            "status": "scored",
+            "score": 100,
+            "verdict": "Correct",
+            "explanation": "Called up; moved +14.7% (5,967.84 → 6,845.50) by 2025-12-31",
+            "start_value": 5967.84,
+            "end_value": 6845.5,
+            "high": 6932.05,
+            "low": 5967.84,
+            "change_pct": 14.71
+          }
+        },
+        {
+          "video": {
+            "video_id": "XYakKALUVH0",
+            "title": "M2 Money Supply is exploding! [Impact on Indian Stock, Bitcoin, US Tech, Gold] | Akshat Shrivastava",
+            "published_at": "2025-06-20",
+            "url": "https://www.youtube.com/watch?v=XYakKALUVH0&t=1074s"
+          },
+          "prediction": {
+            "quote": "silver is going to go up. Okay. So this is a very likely scenario which might happen in the next 5 to 7 years.",
+            "claim": "Silver is likely to increase in price over the next 5 to 7 years.",
+            "timestamp_seconds": 1074,
+            "asset": "SILVER",
+            "stock_ticker": null,
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2030-06-20",
+            "conviction": "hedged",
+            "timestamp": "17:54",
+            "ticker": "SI=F"
+          },
+          "score": {
+            "status": "pending",
+            "score": null,
+            "verdict": "Pending",
+            "explanation": "Deadline 2030-06-20 has not arrived yet"
+          }
+        },
+        {
+          "video": {
+            "video_id": "syNCRpT_xN0",
+            "title": "Make money in the upcoming recession | Akshat Shrivastava",
+            "published_at": "2025-03-30",
+            "url": "https://www.youtube.com/watch?v=syNCRpT_xN0&t=187s"
+          },
+          "prediction": {
+            "quote": "even the India market is likely to go down because of recessionary concerns.",
+            "claim": "The Indian stock market is likely to decline due to recessionary concerns in the US.",
+            "timestamp_seconds": 187,
+            "asset": "NIFTY50",
+            "stock_ticker": null,
+            "direction": "down",
+            "target_value": null,
+            "deadline": "2026-03-30",
+            "conviction": "hedged",
+            "timestamp": "3:07",
+            "ticker": "^NSEI"
+          },
+          "score": {
+            "status": "scored",
+            "score": 100,
+            "verdict": "Correct",
+            "explanation": "Called down; moved -3.6% (23,165.70 → 22,331.40) by 2026-03-30",
+            "start_value": 23165.7,
+            "end_value": 22331.4,
+            "high": 26328.55,
+            "low": 22161.6,
+            "change_pct": -3.6
+          }
+        },
+        {
+          "video": {
+            "video_id": "syNCRpT_xN0",
+            "title": "Make money in the upcoming recession | Akshat Shrivastava",
+            "published_at": "2025-03-30",
+            "url": "https://www.youtube.com/watch?v=syNCRpT_xN0&t=1032s"
+          },
+          "prediction": {
+            "quote": "Will these stocks correct? The short answer looks like a yes.",
+            "claim": "US stock markets are expected to correct as a recession approaches in 2025-2026.",
+            "timestamp_seconds": 1032,
+            "asset": "SP500",
+            "stock_ticker": null,
+            "direction": "down",
+            "target_value": null,
+            "deadline": "2026-12-31",
+            "conviction": "hedged",
+            "timestamp": "17:12",
+            "ticker": "^GSPC"
+          },
+          "score": {
+            "status": "pending",
+            "score": null,
+            "verdict": "Pending",
+            "explanation": "Deadline 2026-12-31 has not arrived yet"
+          }
+        },
+        {
+          "video": {
+            "video_id": "syNCRpT_xN0",
+            "title": "Make money in the upcoming recession | Akshat Shrivastava",
+            "published_at": "2025-03-30",
+            "url": "https://www.youtube.com/watch?v=syNCRpT_xN0&t=1054s"
+          },
+          "prediction": {
+            "quote": "Us is a very strong economy. Stock markets will rebound.",
+            "claim": "The US stock market will rebound over a 3-year investment horizon.",
+            "timestamp_seconds": 1054,
+            "asset": "SP500",
+            "stock_ticker": null,
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2028-03-30",
+            "conviction": "strong",
+            "timestamp": "17:34",
+            "ticker": "^GSPC"
+          },
+          "score": {
+            "status": "pending",
+            "score": null,
+            "verdict": "Pending",
+            "explanation": "Deadline 2028-03-30 has not arrived yet"
+          }
+        },
+        {
+          "video": {
+            "video_id": "jQ2pV7e3nOg",
+            "title": "99% people won't do SIP for 20 years (starting 2025) | Data Backed Analysis",
+            "published_at": "2025-02-14",
+            "url": "https://www.youtube.com/watch?v=jQ2pV7e3nOg&t=960s"
+          },
+          "prediction": {
+            "quote": "I do feel potential in Indian stocks I do feel it is going to do well",
+            "claim": "Indian stock markets are likely to perform well over the long term.",
+            "timestamp_seconds": 960,
+            "asset": "NIFTY50",
+            "stock_ticker": null,
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2026-02-14",
+            "conviction": "hedged",
+            "timestamp": "16:00",
+            "ticker": "^NSEI"
+          },
+          "score": {
+            "status": "scored",
+            "score": 100,
+            "verdict": "Correct",
+            "explanation": "Called up; moved +11.1% (22,929.25 → 25,471.10) by 2026-02-14",
+            "start_value": 22929.25,
+            "end_value": 25471.1,
+            "high": 26328.55,
+            "low": 22082.65,
+            "change_pct": 11.09
+          }
+        },
+        {
+          "video": {
+            "video_id": "mi9MVR0wqZ0",
+            "title": "Lost money in STOCK MARKETS? You need to know these 5 points | Akshat Shrivastava",
+            "published_at": "2024-11-20",
+            "url": "https://www.youtube.com/watch?v=mi9MVR0wqZ0&t=410s"
+          },
+          "prediction": {
+            "quote": "So if we actually analyze the market, this is unlikely to happen. So most likely we will stop somewhere around here.",
+            "claim": "Nifty 50 is unlikely to fall more than 20% and is near a bottom.",
+            "timestamp_seconds": 410,
+            "asset": "NIFTY50",
+            "stock_ticker": null,
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2025-11-20",
+            "conviction": "hedged",
+            "timestamp": "6:50",
+            "ticker": "^NSEI"
+          },
+          "score": {
+            "status": "scored",
+            "score": 100,
+            "verdict": "Correct",
+            "explanation": "Called up; moved +12.2% (23,349.90 → 26,192.15) by 2025-11-20",
+            "start_value": 23349.9,
+            "end_value": 26192.15,
+            "high": 26192.15,
+            "low": 22082.65,
+            "change_pct": 12.17
+          }
+        },
+        {
+          "video": {
+            "video_id": "mi9MVR0wqZ0",
+            "title": "Lost money in STOCK MARKETS? You need to know these 5 points | Akshat Shrivastava",
+            "published_at": "2024-11-20",
+            "url": "https://www.youtube.com/watch?v=mi9MVR0wqZ0&t=704s"
+          },
+          "prediction": {
+            "quote": "There is a very high chance of D-Mart getting correct.",
+            "claim": "DMart stock is likely to undergo a price correction.",
+            "timestamp_seconds": 704,
+            "asset": "STOCK",
+            "stock_ticker": "DMART.NS",
+            "direction": "down",
+            "target_value": null,
+            "deadline": "2025-02-18",
+            "conviction": "hedged",
+            "timestamp": "11:44",
+            "ticker": "DMART.NS"
+          },
+          "score": {
+            "status": "scored",
+            "score": 0,
+            "verdict": "Wrong",
+            "explanation": "Called down; moved +1.5% (3,622.90 → 3,676.60) by 2025-02-18",
+            "start_value": 3622.9,
+            "end_value": 3676.6,
+            "high": 4025.2,
+            "low": 3408.3,
+            "change_pct": 1.48
+          }
+        },
+        {
+          "video": {
+            "video_id": "cVNakcTzoaw",
+            "title": "How to identify Good Stocks in a falling market | Akshat Shrivastava",
+            "published_at": "2024-08-07",
+            "url": "https://www.youtube.com/watch?v=cVNakcTzoaw&t=115s"
+          },
+          "prediction": {
+            "quote": "mutual funds sips then you know what something like cams can give or continue to give good run up",
+            "claim": "CAMS stock is likely to continue its upward rally as mutual fund SIP inflows grow.",
+            "timestamp_seconds": 115,
+            "asset": "STOCK",
+            "stock_ticker": "CAMS.NS",
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2025-08-07",
+            "conviction": "hedged",
+            "timestamp": "1:55",
+            "ticker": "CAMS.NS"
+          },
+          "score": {
+            "status": "scored",
+            "score": 0,
+            "verdict": "Wrong",
+            "explanation": "Called up; moved -6.0% (793.08 → 745.43) by 2025-08-07",
+            "start_value": 793.08,
+            "end_value": 745.43,
+            "high": 1020.24,
+            "low": 608.92,
+            "change_pct": -6.01
+          }
+        },
+        {
+          "video": {
+            "video_id": "RyN959r0hw8",
+            "title": "Why RICH people will leave India .....(you should too?) [8 Wealth Trends that will define India]",
+            "published_at": "2024-04-22",
+            "url": "https://www.youtube.com/watch?v=RyN959r0hw8&t=1026s"
+          },
+          "prediction": {
+            "quote": "people in India who invest they are going to become rich... stock market alltime High... this trend is it going to change the short answer is no this trend is not going to change",
+            "claim": "The Indian stock market will continue to rise.",
+            "timestamp_seconds": 1026,
+            "asset": "NIFTY50",
+            "stock_ticker": null,
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2025-04-22",
+            "conviction": "strong",
+            "timestamp": "17:06",
+            "ticker": "^NSEI"
+          },
+          "score": {
+            "status": "scored",
+            "score": 100,
+            "verdict": "Correct",
+            "explanation": "Called up; moved +8.2% (22,336.40 → 24,167.25) by 2025-04-22",
+            "start_value": 22336.4,
+            "end_value": 24167.25,
+            "high": 26216.05,
+            "low": 21884.5,
+            "change_pct": 8.2
+          }
+        },
+        {
+          "video": {
+            "video_id": "RyN959r0hw8",
+            "title": "Why RICH people will leave India .....(you should too?) [8 Wealth Trends that will define India]",
+            "published_at": "2024-04-22",
+            "url": "https://www.youtube.com/watch?v=RyN959r0hw8&t=1031s"
+          },
+          "prediction": {
+            "quote": "gold alltime High... this trend is it going to change the short answer is no this trend is not going to change",
+            "claim": "Gold prices will continue to trend upwards.",
+            "timestamp_seconds": 1031,
+            "asset": "GOLD",
+            "stock_ticker": null,
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2025-04-22",
+            "conviction": "strong",
+            "timestamp": "17:11",
+            "ticker": "GC=F"
+          },
+          "score": {
+            "status": "scored",
+            "score": 100,
+            "verdict": "Correct",
+            "explanation": "Called up; moved +45.7% (2,346.40 → 3,419.40) by 2025-04-22",
+            "start_value": 2346.4,
+            "end_value": 3419.4,
+            "high": 3425.3,
+            "low": 2302.9,
+            "change_pct": 45.73
+          }
+        },
+        {
+          "video": {
+            "video_id": "RyN959r0hw8",
+            "title": "Why RICH people will leave India .....(you should too?) [8 Wealth Trends that will define India]",
+            "published_at": "2024-04-22",
+            "url": "https://www.youtube.com/watch?v=RyN959r0hw8&t=1036s"
+          },
+          "prediction": {
+            "quote": "crypto Bitcoin alltime high... this trend is it going to change the short answer is no this trend is not going to change",
+            "claim": "Bitcoin will continue its upward price trend.",
+            "timestamp_seconds": 1036,
+            "asset": "BITCOIN",
+            "stock_ticker": null,
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2025-04-22",
+            "conviction": "strong",
+            "timestamp": "17:16",
+            "ticker": "BTC-USD"
+          },
+          "score": {
+            "status": "scored",
+            "score": 100,
+            "verdict": "Correct",
+            "explanation": "Called up; moved +39.8% (66,837.68 → 93,441.89) by 2025-04-22",
+            "start_value": 66837.68,
+            "end_value": 93441.89,
+            "high": 106146.27,
+            "low": 53948.75,
+            "change_pct": 39.8
+          }
+        },
+        {
+          "video": {
+            "video_id": "vQo5z2xkYwg",
+            "title": "A MEGA BULL RUN will happen due to these 5 Macro Trends?",
+            "published_at": "2023-09-25",
+            "url": "https://www.youtube.com/watch?v=vQo5z2xkYwg&t=41s"
+          },
+          "prediction": {
+            "quote": "Indian rupee is likely to get stronger.",
+            "claim": "The Indian Rupee is likely to appreciate against the US Dollar.",
+            "timestamp_seconds": 41,
+            "asset": "USDINR",
+            "stock_ticker": null,
+            "direction": "down",
+            "target_value": null,
+            "deadline": "2024-09-25",
+            "conviction": "hedged",
+            "timestamp": "0:41",
+            "ticker": "USDINR=X"
+          },
+          "score": {
+            "status": "scored",
+            "score": 0,
+            "verdict": "Wrong",
+            "explanation": "Called down; moved +0.7% (82.97 → 83.57) by 2024-09-25",
+            "start_value": 82.97,
+            "end_value": 83.57,
+            "high": 85.19,
+            "low": 82.3,
+            "change_pct": 0.71
+          }
+        },
+        {
+          "video": {
+            "video_id": "vQo5z2xkYwg",
+            "title": "A MEGA BULL RUN will happen due to these 5 Macro Trends?",
+            "published_at": "2023-09-25",
+            "url": "https://www.youtube.com/watch?v=vQo5z2xkYwg&t=467s"
+          },
+          "prediction": {
+            "quote": "banking stocks are likely to do well.",
+            "claim": "Indian banking stocks are likely to perform well.",
+            "timestamp_seconds": 467,
+            "asset": "NIFTY_BANK",
+            "stock_ticker": null,
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2024-09-25",
+            "conviction": "hedged",
+            "timestamp": "7:47",
+            "ticker": "^NSEBANK"
+          },
+          "score": {
+            "status": "scored",
+            "score": 100,
+            "verdict": "Correct",
+            "explanation": "Called up; moved +20.9% (44,766.10 → 54,101.65) by 2024-09-25",
+            "start_value": 44766.1,
+            "end_value": 54101.65,
+            "high": 54105.8,
+            "low": 42280.15,
+            "change_pct": 20.85
+          }
+        },
+        {
+          "video": {
+            "video_id": "vQo5z2xkYwg",
+            "title": "A MEGA BULL RUN will happen due to these 5 Macro Trends?",
+            "published_at": "2023-09-25",
+            "url": "https://www.youtube.com/watch?v=vQo5z2xkYwg&t=1103s"
+          },
+          "prediction": {
+            "quote": "it looks like that the year 2024 and 2025 are going to be good years for the stock investing.",
+            "claim": "The Indian stock market is expected to perform well during 2024 and 2025.",
+            "timestamp_seconds": 1103,
+            "asset": "NIFTY50",
+            "stock_ticker": null,
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2025-12-31",
+            "conviction": "hedged",
+            "timestamp": "18:23",
+            "ticker": "^NSEI"
+          },
+          "score": {
+            "status": "scored",
+            "score": 100,
+            "verdict": "Correct",
+            "explanation": "Called up; moved +32.8% (19,674.55 → 26,129.60) by 2025-12-31",
+            "start_value": 19674.55,
+            "end_value": 26129.6,
+            "high": 26216.05,
+            "low": 18857.25,
+            "change_pct": 32.81
+          }
+        },
+        {
+          "video": {
+            "video_id": "9U4soyZHs0M",
+            "title": "Stocks to BUY at Nifty all time high | Fundemental Analysis",
+            "published_at": "2023-06-30",
+            "url": "https://www.youtube.com/watch?v=9U4soyZHs0M&t=243s"
+          },
+          "prediction": {
+            "quote": "we are at a very young bull run what is the meaning of that it means that bull run has just started it is going to last for a fairly long period of time as for my understanding it could be one year one and a half two years",
+            "claim": "The Indian stock market is at the start of a bull run that will last for 1 to 2 years.",
+            "timestamp_seconds": 243,
+            "asset": "NIFTY50",
+            "stock_ticker": null,
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2025-06-30",
+            "conviction": "hedged",
+            "timestamp": "4:03",
+            "ticker": "^NSEI"
+          },
+          "score": {
+            "status": "scored",
+            "score": 100,
+            "verdict": "Correct",
+            "explanation": "Called up; moved +33.0% (19,189.05 → 25,517.05) by 2025-06-30",
+            "start_value": 19189.05,
+            "end_value": 25517.05,
+            "high": 26216.05,
+            "low": 18857.25,
+            "change_pct": 32.98
+          }
+        },
+        {
+          "video": {
+            "video_id": "9U4soyZHs0M",
+            "title": "Stocks to BUY at Nifty all time high | Fundemental Analysis",
+            "published_at": "2023-06-30",
+            "url": "https://www.youtube.com/watch?v=9U4soyZHs0M&t=1060s"
+          },
+          "prediction": {
+            "quote": "even if it goes to this resistance level which is like 3,000 now what is the total gain that you'll be making you can easily make like a 33% gain on something like HDFC AMC",
+            "claim": "HDFC AMC stock is capable of reaching its 3,000 rupee resistance level for a 33% gain.",
+            "timestamp_seconds": 1060,
+            "asset": "STOCK",
+            "stock_ticker": "HDFCAMC.NS",
+            "direction": "target_above",
+            "target_value": 3000.0,
+            "deadline": "2024-06-30",
+            "conviction": "hedged",
+            "timestamp": "17:40",
+            "ticker": "HDFCAMC.NS"
+          },
+          "score": {
+            "status": "scored",
+            "score": 0,
+            "verdict": "Missed target",
+            "explanation": "Target 3,000.00; best reached 1,975.70 before 2024-06-30 (closed at 1,917.92)",
+            "start_value": 1083.34,
+            "end_value": 1917.92,
+            "high": 1975.7,
+            "low": 1061.21,
+            "change_pct": 77.04
+          }
+        },
+        {
+          "video": {
+            "video_id": "9U4soyZHs0M",
+            "title": "Stocks to BUY at Nifty all time high | Fundemental Analysis",
+            "published_at": "2023-06-30",
+            "url": "https://www.youtube.com/watch?v=9U4soyZHs0M&t=670s"
+          },
+          "prediction": {
+            "quote": "even if it remotely becomes profitable there is a good chance that the stock price will double from here",
+            "claim": "Paytm stock price is likely to double if the company approaches profitability.",
+            "timestamp_seconds": 670,
+            "asset": "STOCK",
+            "stock_ticker": "PAYTM.NS",
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2025-06-30",
+            "conviction": "hedged",
+            "timestamp": "11:10",
+            "ticker": "PAYTM.NS"
+          },
+          "score": {
+            "status": "scored",
+            "score": 100,
+            "verdict": "Correct",
+            "explanation": "Called up; moved +6.5% (867.85 → 924.00) by 2025-06-30",
+            "start_value": 867.85,
+            "end_value": 924.0,
+            "high": 1020.9,
+            "low": 317.15,
+            "change_pct": 6.47
+          }
+        },
+        {
+          "video": {
+            "video_id": "9U4soyZHs0M",
+            "title": "Stocks to BUY at Nifty all time high | Fundemental Analysis",
+            "published_at": "2023-06-30",
+            "url": "https://www.youtube.com/watch?v=9U4soyZHs0M&t=1163s"
+          },
+          "prediction": {
+            "quote": "what is the amount of gain that you could make from a stock like HDFC bank so this is roughly 36%",
+            "claim": "HDFC Bank stock has technical upside potential of roughly 36%.",
+            "timestamp_seconds": 1163,
+            "asset": "STOCK",
+            "stock_ticker": "HDFCBANK.NS",
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2024-06-30",
+            "conviction": "hedged",
+            "timestamp": "19:23",
+            "ticker": "HDFCBANK.NS"
+          },
+          "score": {
+            "status": "scored",
+            "score": 100,
+            "verdict": "Correct",
+            "explanation": "Called up; moved +0.3% (814.57 → 817.16) by 2024-06-30",
+            "start_value": 814.57,
+            "end_value": 817.16,
+            "high": 830.53,
+            "low": 662.64,
+            "change_pct": 0.32
+          }
+        },
+        {
+          "video": {
+            "video_id": "RuomDiUDBNw",
+            "title": "The worst is yet to come | Fundamental Analysis of our Economy & Stock Markets",
+            "published_at": "2023-04-21",
+            "url": "https://www.youtube.com/watch?v=RuomDiUDBNw&t=1224s"
+          },
+          "prediction": {
+            "quote": "in the short run the stock markets might very well rally in fact I'm of the sentiment that the stock markets will rally",
+            "claim": "The Indian stock market is expected to rally in the short term.",
+            "timestamp_seconds": 1224,
+            "asset": "NIFTY50",
+            "stock_ticker": null,
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2023-07-20",
+            "conviction": "hedged",
+            "timestamp": "20:24",
+            "ticker": "^NSEI"
+          },
+          "score": {
+            "status": "scored",
+            "score": 100,
+            "verdict": "Correct",
+            "explanation": "Called up; moved +13.4% (17,624.05 → 19,979.15) by 2023-07-20",
+            "start_value": 17624.05,
+            "end_value": 19979.15,
+            "high": 19979.15,
+            "low": 17624.05,
+            "change_pct": 13.36
+          }
+        },
+        {
+          "video": {
+            "video_id": "RuomDiUDBNw",
+            "title": "The worst is yet to come | Fundamental Analysis of our Economy & Stock Markets",
+            "published_at": "2023-04-21",
+            "url": "https://www.youtube.com/watch?v=RuomDiUDBNw&t=1108s"
+          },
+          "prediction": {
+            "quote": "right now we are at 5% 6% interest rate in the US this will be cut and the stock markets are going to rally",
+            "claim": "US stock markets will rally as the Federal Reserve cuts interest rates.",
+            "timestamp_seconds": 1108,
+            "asset": "SP500",
+            "stock_ticker": null,
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2024-04-21",
+            "conviction": "hedged",
+            "timestamp": "18:28",
+            "ticker": "^GSPC"
+          },
+          "score": {
+            "status": "scored",
+            "score": 100,
+            "verdict": "Correct",
+            "explanation": "Called up; moved +20.2% (4,133.52 → 4,967.23) by 2024-04-21",
+            "start_value": 4133.52,
+            "end_value": 4967.23,
+            "high": 5254.35,
+            "low": 4055.99,
+            "change_pct": 20.17
+          }
+        },
+        {
+          "video": {
+            "video_id": "ZAkbQF5rI70",
+            "title": "Modi, Adani & Soros debate- who is RIGHT? And, the impact on Indian Stock Markets #georgesoros",
+            "published_at": "2023-02-18",
+            "url": "https://www.youtube.com/watch?v=ZAkbQF5rI70&t=1137s"
+          },
+          "prediction": {
+            "quote": "can it fall to 17,000 15,000 maybe in the short term",
+            "claim": "Nifty 50 could fall to 17,000 in the short term.",
+            "timestamp_seconds": 1137,
+            "asset": "NIFTY50",
+            "stock_ticker": null,
+            "direction": "target_below",
+            "target_value": 17000.0,
+            "deadline": "2023-05-19",
+            "conviction": "hedged",
+            "timestamp": "18:57",
+            "ticker": "^NSEI"
+          },
+          "score": {
+            "status": "scored",
+            "score": 100,
+            "verdict": "Hit target",
+            "explanation": "Target 17,000.00; best reached 16,945.05 before 2023-05-19 (closed at 18,203.40)",
+            "start_value": 17844.6,
+            "end_value": 18203.4,
+            "high": 18398.85,
+            "low": 16945.05,
+            "change_pct": 2.01
+          }
+        },
+        {
+          "video": {
+            "video_id": "ZAkbQF5rI70",
+            "title": "Modi, Adani & Soros debate- who is RIGHT? And, the impact on Indian Stock Markets #georgesoros",
+            "published_at": "2023-02-18",
+            "url": "https://www.youtube.com/watch?v=ZAkbQF5rI70&t=1151s"
+          },
+          "prediction": {
+            "quote": "we are close to a rally this is the Viewpoint with which I'm operating",
+            "claim": "Nifty 50 is close to entering a market rally.",
+            "timestamp_seconds": 1151,
+            "asset": "NIFTY50",
+            "stock_ticker": null,
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2023-05-19",
+            "conviction": "hedged",
+            "timestamp": "19:11",
+            "ticker": "^NSEI"
+          },
+          "score": {
+            "status": "scored",
+            "score": 100,
+            "verdict": "Correct",
+            "explanation": "Called up; moved +2.0% (17,844.60 → 18,203.40) by 2023-05-19",
+            "start_value": 17844.6,
+            "end_value": 18203.4,
+            "high": 18398.85,
+            "low": 16945.05,
+            "change_pct": 2.01
+          }
+        },
+        {
+          "video": {
+            "video_id": "-220Im-cYgw",
+            "title": "LIVE: Discussion on interest rate hikes (US FED Hike & RBI) - and its impact on Indian Stock Market",
+            "published_at": "2022-11-03",
+            "url": "https://www.youtube.com/watch?v=-220Im-cYgw&t=889s"
+          },
+          "prediction": {
+            "quote": "what is going to happen over the next one one and a half years is fairly simple... I do genuinely feel that we will hit that 21,500 Mark",
+            "claim": "Nifty 50 will reach the 21,500 mark within the next 1 to 1.5 years.",
+            "timestamp_seconds": 889,
+            "asset": "NIFTY50",
+            "stock_ticker": null,
+            "direction": "target_above",
+            "target_value": 21500.0,
+            "deadline": "2024-05-03",
+            "conviction": "hedged",
+            "timestamp": "14:49",
+            "ticker": "^NSEI"
+          },
+          "score": {
+            "status": "scored",
+            "score": 100,
+            "verdict": "Hit target",
+            "explanation": "Target 21,500.00; best reached 22,753.80 before 2024-05-03 (closed at 22,475.85)",
+            "start_value": 18052.7,
+            "end_value": 22475.85,
+            "high": 22753.8,
+            "low": 16945.05,
+            "change_pct": 24.5
+          }
+        },
+        {
+          "video": {
+            "video_id": "-220Im-cYgw",
+            "title": "LIVE: Discussion on interest rate hikes (US FED Hike & RBI) - and its impact on Indian Stock Market",
+            "published_at": "2022-11-03",
+            "url": "https://www.youtube.com/watch?v=-220Im-cYgw&t=1178s"
+          },
+          "prediction": {
+            "quote": "Any comment in zomato I'm bullish about zato as I've been saying",
+            "claim": "Zomato stock price will go up.",
+            "timestamp_seconds": 1178,
+            "asset": "STOCK",
+            "stock_ticker": "ZOMATO.NS",
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2023-11-03",
+            "conviction": "strong",
+            "timestamp": "19:38",
+            "ticker": "ZOMATO.NS"
+          },
+          "score": {
+            "status": "unverifiable",
+            "score": null,
+            "verdict": "Unverifiable",
+            "explanation": "No market data available for this asset"
+          }
+        },
+        {
+          "video": {
+            "video_id": "-220Im-cYgw",
+            "title": "LIVE: Discussion on interest rate hikes (US FED Hike & RBI) - and its impact on Indian Stock Market",
+            "published_at": "2022-11-03",
+            "url": "https://www.youtube.com/watch?v=-220Im-cYgw&t=1552s"
+          },
+          "prediction": {
+            "quote": "it is quite given that it is unlikely that the markets are going to correct very aggressively... falling below let's say 6 15,500 levels",
+            "claim": "Nifty 50 is unlikely to fall below the 15,500 level.",
+            "timestamp_seconds": 1552,
+            "asset": "NIFTY50",
+            "stock_ticker": null,
+            "direction": "target_above",
+            "target_value": 15500.0,
+            "deadline": "2023-11-03",
+            "conviction": "hedged",
+            "timestamp": "25:52",
+            "ticker": "^NSEI"
+          },
+          "score": {
+            "status": "scored",
+            "score": 100,
+            "verdict": "Hit target",
+            "explanation": "Target 15,500.00; best reached 20,192.35 before 2023-11-03 (closed at 19,230.60)",
+            "start_value": 18052.7,
+            "end_value": 19230.6,
+            "high": 20192.35,
+            "low": 16945.05,
+            "change_pct": 6.52
+          }
+        },
+        {
+          "video": {
+            "video_id": "9DhfS8VT-u4",
+            "title": "7 Key Market Predictions | Fundamental and Macro Analysis",
+            "published_at": "2022-08-28",
+            "url": "https://www.youtube.com/watch?v=9DhfS8VT-u4&t=191s"
+          },
+          "prediction": {
+            "quote": "one day this Nifty is going to move up quite aggressively and that will be called as a breakout phase for Nifty... according to me yes we are very close to that breakout phase now",
+            "claim": "Nifty 50 is close to an aggressive upside breakout in the short term.",
+            "timestamp_seconds": 191,
+            "asset": "NIFTY50",
+            "stock_ticker": null,
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2022-11-26",
+            "conviction": "hedged",
+            "timestamp": "3:11",
+            "ticker": "^NSEI"
+          },
+          "score": {
+            "status": "scored",
+            "score": 100,
+            "verdict": "Correct",
+            "explanation": "Called up; moved +6.9% (17,312.90 → 18,512.75) by 2022-11-26",
+            "start_value": 17312.9,
+            "end_value": 18512.75,
+            "high": 18512.75,
+            "low": 16818.1,
+            "change_pct": 6.93
+          }
+        },
+        {
+          "video": {
+            "video_id": "9DhfS8VT-u4",
+            "title": "7 Key Market Predictions | Fundamental and Macro Analysis",
+            "published_at": "2022-08-28",
+            "url": "https://www.youtube.com/watch?v=9DhfS8VT-u4&t=598s"
+          },
+          "prediction": {
+            "quote": "They might come down at least in the short term that is again my assumption that these companies might correct a little bit in the short term",
+            "claim": "HDFC Bank stock might experience a small correction in the short term.",
+            "timestamp_seconds": 598,
+            "asset": "STOCK",
+            "stock_ticker": "HDFCBANK.NS",
+            "direction": "down",
+            "target_value": null,
+            "deadline": "2022-11-26",
+            "conviction": "hedged",
+            "timestamp": "9:58",
+            "ticker": "HDFCBANK.NS"
+          },
+          "score": {
+            "status": "scored",
+            "score": 0,
+            "verdict": "Wrong",
+            "explanation": "Called down; moved +12.4% (681.32 → 765.70) by 2022-11-26",
+            "start_value": 681.32,
+            "end_value": 765.7,
+            "high": 772.92,
+            "low": 654.32,
+            "change_pct": 12.38
+          }
+        },
+        {
+          "video": {
+            "video_id": "g5pV1X0Ej08",
+            "title": "Buy STOCKS or WAIT? [Buffett invests $20 BN....] | Economic Analysis of 2022 Markets",
+            "published_at": "2022-05-31",
+            "url": "https://www.youtube.com/watch?v=g5pV1X0Ej08&t=874s"
+          },
+          "prediction": {
+            "quote": "going forward there is a very high likelihood that the markets are going to correct because there is correction that is happening in the bond market and it will get reflected in the equity Market",
+            "claim": "The stock market is likely to experience a correction going forward due to spillovers from the bond market.",
+            "timestamp_seconds": 874,
+            "asset": "NIFTY50",
+            "stock_ticker": null,
+            "direction": "down",
+            "target_value": null,
+            "deadline": "2023-05-31",
+            "conviction": "hedged",
+            "timestamp": "14:34",
+            "ticker": "^NSEI"
+          },
+          "score": {
+            "status": "scored",
+            "score": 0,
+            "verdict": "Wrong",
+            "explanation": "Called down; moved +11.8% (16,584.55 → 18,534.40) by 2023-05-31",
+            "start_value": 16584.55,
+            "end_value": 18534.4,
+            "high": 18812.5,
+            "low": 15293.5,
+            "change_pct": 11.76
+          }
+        },
+        {
+          "video": {
+            "video_id": "aYzxX-T1CUs",
+            "title": "Russia buying more GOLD! How will it impact the Indian and the US stock markets?",
+            "published_at": "2022-04-01",
+            "url": "https://www.youtube.com/watch?v=aYzxX-T1CUs&t=834s"
+          },
+          "prediction": {
+            "quote": "A fundamental truth that is definitely happening is that the US is losing its Edge and the US dollar is on a downfall",
+            "claim": "The US dollar is on a downfall.",
+            "timestamp_seconds": 834,
+            "asset": "USDINR",
+            "stock_ticker": null,
+            "direction": "down",
+            "target_value": null,
+            "deadline": "2023-04-01",
+            "conviction": "strong",
+            "timestamp": "13:54",
+            "ticker": "USDINR=X"
+          },
+          "score": {
+            "status": "scored",
+            "score": 0,
+            "verdict": "Wrong",
+            "explanation": "Called down; moved +8.2% (75.91 → 82.10) by 2023-04-01",
+            "start_value": 75.91,
+            "end_value": 82.1,
+            "high": 83.0,
+            "low": 75.45,
+            "change_pct": 8.16
+          }
+        },
+        {
+          "video": {
+            "video_id": "mob-MKBf-Pk",
+            "title": "How to invest in volatile markets safely",
+            "published_at": "2022-02-15",
+            "url": "https://www.youtube.com/watch?v=mob-MKBf-Pk&t=106s"
+          },
+          "prediction": {
+            "quote": "people are predicting that we will reach to 15,000 Nifty etc etc no doubt about that we very well might",
+            "claim": "Nifty 50 might correct down to the 15,000 level.",
+            "timestamp_seconds": 106,
+            "asset": "NIFTY50",
+            "stock_ticker": null,
+            "direction": "target_below",
+            "target_value": 15000.0,
+            "deadline": "2023-02-15",
+            "conviction": "hedged",
+            "timestamp": "1:46",
+            "ticker": "^NSEI"
+          },
+          "score": {
+            "status": "scored",
+            "score": 87,
+            "verdict": "Near miss",
+            "explanation": "Target 15,000.00; best reached 15,293.50 before 2023-02-15 (closed at 18,015.85)",
+            "start_value": 17352.45,
+            "end_value": 18015.85,
+            "high": 18812.5,
+            "low": 15293.5,
+            "change_pct": 3.82
+          }
+        },
+        {
+          "video": {
+            "video_id": "mob-MKBf-Pk",
+            "title": "How to invest in volatile markets safely",
+            "published_at": "2022-02-15",
+            "url": "https://www.youtube.com/watch?v=mob-MKBf-Pk&t=785s"
+          },
+          "prediction": {
+            "quote": "what will happen in the next four years so again the stock price is likely to double from this point",
+            "claim": "Hindustan Unilever stock price is likely to double over the next four years.",
+            "timestamp_seconds": 785,
+            "asset": "STOCK",
+            "stock_ticker": "HINDUNILVR.NS",
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2026-02-15",
+            "conviction": "hedged",
+            "timestamp": "13:05",
+            "ticker": "HINDUNILVR.NS"
+          },
+          "score": {
+            "status": "scored",
+            "score": 100,
+            "verdict": "Correct",
+            "explanation": "Called up; moved +8.0% (2,092.92 → 2,260.55) by 2026-02-15",
+            "start_value": 2092.92,
+            "end_value": 2260.55,
+            "high": 2882.52,
+            "low": 1776.58,
+            "change_pct": 8.01
+          }
+        }
+      ]
+    },
+    {
+      "creator_name": "Ankur Warikoo",
+      "channel_id": "UCRzYN32xtBf3Yxsx5BvJWJw",
+      "channel_url": "https://www.youtube.com/channel/UCRzYN32xtBf3Yxsx5BvJWJw",
+      "videos_checked": 25,
+      "average_score": 50.0,
+      "resolved": 2,
+      "pending": 5,
+      "unverifiable": 0,
+      "ranked": false,
+      "predictions": [
+        {
+          "video": {
+            "video_id": "T1kWDa3WK7A",
+            "title": "How to Invest in US Stocks from India in 2026 | Ankur Warikoo Hindi",
+            "published_at": "2026-08-29",
+            "url": "https://www.youtube.com/watch?v=T1kWDa3WK7A&t=84s"
+          },
+          "prediction": {
+            "quote": "माय एजम्पशन इज़ कि करेक्शन तो एक्सपेक्ट करना चाहिए।",
+            "claim": "A market correction is expected in the US stock market.",
+            "timestamp_seconds": 84,
+            "asset": "SP500",
+            "stock_ticker": null,
+            "direction": "down",
+            "target_value": null,
+            "deadline": "2027-08-29",
+            "conviction": "hedged",
+            "timestamp": "1:24",
+            "ticker": "^GSPC"
+          },
+          "score": {
+            "status": "pending",
+            "score": null,
+            "verdict": "Pending",
+            "explanation": "Deadline 2027-08-29 has not arrived yet"
+          }
+        },
+        {
+          "video": {
+            "video_id": "FeYZBbMBgmY",
+            "title": "Your 2026 Mutual Fund Strategy According to Salary - COMPLETE GUIDE! | Ankur Warikoo Hindi",
+            "published_at": "2025-11-15",
+            "url": "https://www.youtube.com/watch?v=FeYZBbMBgmY&t=311s"
+          },
+          "prediction": {
+            "quote": "मुझे लगता है कि स्टॉक मार्केट विल गो डाउन इन 2026।",
+            "claim": "The stock market will go down in 2026.",
+            "timestamp_seconds": 311,
+            "asset": "NIFTY50",
+            "stock_ticker": null,
+            "direction": "down",
+            "target_value": null,
+            "deadline": "2026-12-31",
+            "conviction": "hedged",
+            "timestamp": "5:11",
+            "ticker": "^NSEI"
+          },
+          "score": {
+            "status": "pending",
+            "score": null,
+            "verdict": "Pending",
+            "explanation": "Deadline 2026-12-31 has not arrived yet"
+          }
+        },
+        {
+          "video": {
+            "video_id": "FeYZBbMBgmY",
+            "title": "Your 2026 Mutual Fund Strategy According to Salary - COMPLETE GUIDE! | Ankur Warikoo Hindi",
+            "published_at": "2025-11-15",
+            "url": "https://www.youtube.com/watch?v=FeYZBbMBgmY&t=411s"
+          },
+          "prediction": {
+            "quote": "गोल्ड प्राइस बिटकॉइन विल इंक्रीस एंड सेविंग्स रेट्स विल गो अप।",
+            "claim": "Gold prices and Bitcoin will increase by the end of 2026.",
+            "timestamp_seconds": 411,
+            "asset": "GOLD",
+            "stock_ticker": null,
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2026-12-31",
+            "conviction": "strong",
+            "timestamp": "6:51",
+            "ticker": "GC=F"
+          },
+          "score": {
+            "status": "pending",
+            "score": null,
+            "verdict": "Pending",
+            "explanation": "Deadline 2026-12-31 has not arrived yet"
+          }
+        },
+        {
+          "video": {
+            "video_id": "FeYZBbMBgmY",
+            "title": "Your 2026 Mutual Fund Strategy According to Salary - COMPLETE GUIDE! | Ankur Warikoo Hindi",
+            "published_at": "2025-11-15",
+            "url": "https://www.youtube.com/watch?v=FeYZBbMBgmY&t=411s"
+          },
+          "prediction": {
+            "quote": "गोल्ड प्राइस बिटकॉइन विल इंक्रीस एंड सेविंग्स रेट्स विल गो अप।",
+            "claim": "Bitcoin prices will increase by the end of 2026.",
+            "timestamp_seconds": 411,
+            "asset": "BITCOIN",
+            "stock_ticker": null,
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2026-12-31",
+            "conviction": "strong",
+            "timestamp": "6:51",
+            "ticker": "BTC-USD"
+          },
+          "score": {
+            "status": "pending",
+            "score": null,
+            "verdict": "Pending",
+            "explanation": "Deadline 2026-12-31 has not arrived yet"
+          }
+        },
+        {
+          "video": {
+            "video_id": "8UzLUXL--FA",
+            "title": "SIP + Gold: How to BALANCE Your PORTFOLIO? | Ankur Warikoo Hindi",
+            "published_at": "2025-04-12",
+            "url": "https://www.youtube.com/watch?v=8UzLUXL--FA&t=1052s"
+          },
+          "prediction": {
+            "quote": "मेरी ऐसी प्रेडिक्शन है कि एसजीबीस वापस नहीं आएंगे।",
+            "claim": "SGBs (Sovereign Gold Bonds) will not make a comeback.",
+            "timestamp_seconds": 1052,
+            "asset": "GOLD",
+            "stock_ticker": null,
+            "direction": "down",
+            "target_value": null,
+            "deadline": "2026-04-12",
+            "conviction": "hedged",
+            "timestamp": "17:32",
+            "ticker": "GC=F"
+          },
+          "score": {
+            "status": "scored",
+            "score": 0,
+            "verdict": "Wrong",
+            "explanation": "Called down; moved +48.4% (3,226.30 → 4,787.40) by 2026-04-12",
+            "start_value": 3226.3,
+            "end_value": 4787.4,
+            "high": 5318.4,
+            "low": 3187.2,
+            "change_pct": 48.39
+          }
+        },
+        {
+          "video": {
+            "video_id": "OOogQ83707k",
+            "title": "Financial Management with an 8 Figure Salary | Personal Finance 2023 | Warikoo Hindi",
+            "published_at": "2023-08-19",
+            "url": "https://www.youtube.com/watch?v=OOogQ83707k&t=0s"
+          },
+          "prediction": {
+            "quote": "मेरा ये विश्वास है कि ये आगे जाके बहुत वैल्युएबल होंगे ऊपर नीचे चलता रहता है मैं इसको देखा भी नहीं हूं",
+            "claim": "Bitcoin, Ethereum, and Solana will be very valuable in the future.",
+            "timestamp_seconds": 0,
+            "asset": "BITCOIN",
+            "stock_ticker": null,
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2024-08-19",
+            "conviction": "hedged",
+            "timestamp": "0:00",
+            "ticker": "BTC-USD"
+          },
+          "score": {
+            "status": "scored",
+            "score": 100,
+            "verdict": "Correct",
+            "explanation": "Called up; moved +128.0% (26,096.21 → 59,493.45) by 2024-08-19",
+            "start_value": 26096.21,
+            "end_value": 59493.45,
+            "high": 73083.5,
+            "low": 25162.65,
+            "change_pct": 127.98
+          }
+        },
+        {
+          "video": {
+            "video_id": "roPVYvWLZCc",
+            "title": "NRIs Investments in Indian Stock Market | Investing for Beginners 2023 | Ankur Warikoo Hindi",
+            "published_at": "2022-09-15",
+            "url": "https://www.youtube.com/watch?v=roPVYvWLZCc&t=0s"
+          },
+          "prediction": {
+            "quote": "मेरी प्रिडिक्शन यही है की अगले 20 30 साल डी इंडियन स्टॉक मार्केट विल आउट परफॉर्म एवरी आदर स्टॉक मार्केट इन डी वर्ल्ड",
+            "claim": "The Indian stock market will outperform every other stock market in the world over the next 20 to 30 years.",
+            "timestamp_seconds": 0,
+            "asset": "NIFTY50",
+            "stock_ticker": null,
+            "direction": "up",
+            "target_value": null,
+            "deadline": "2052-09-15",
+            "conviction": "strong",
+            "timestamp": "0:00",
+            "ticker": "^NSEI"
+          },
+          "score": {
+            "status": "pending",
+            "score": null,
+            "verdict": "Pending",
+            "explanation": "Deadline 2052-09-15 has not arrived yet"
+          }
+        }
+      ]
+    }
+  ]
 }

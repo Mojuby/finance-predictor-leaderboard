@@ -1,0 +1,17 @@
+{
+  "prompt_version": "v3",
+  "model": "gemini-3.5-flash-lite",
+  "predictions": [
+    {
+      "quote": "and we are expecting that to go to 350 billion in five years",
+      "claim": "IT exports will grow to 350 billion in five years.",
+      "timestamp_seconds": 4803,
+      "asset": "STOCK",
+      "stock_ticker": "HAPPSTMND.NS",
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2027-02-02",
+      "conviction": "strong"
+    }
+  ]
+}

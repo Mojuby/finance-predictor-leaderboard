@@ -1,0 +1,28 @@
+{
+  "prompt_version": "v3",
+  "model": "gemini-3.6-flash",
+  "predictions": [
+    {
+      "quote": "in the short run the stock markets might very well rally in fact I'm of the sentiment that the stock markets will rally",
+      "claim": "The Indian stock market is expected to rally in the short term.",
+      "timestamp_seconds": 1224,
+      "asset": "NIFTY50",
+      "stock_ticker": null,
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2023-07-20",
+      "conviction": "hedged"
+    },
+    {
+      "quote": "right now we are at 5% 6% interest rate in the US this will be cut and the stock markets are going to rally",
+      "claim": "US stock markets will rally as the Federal Reserve cuts interest rates.",
+      "timestamp_seconds": 1108,
+      "asset": "SP500",
+      "stock_ticker": null,
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2024-04-21",
+      "conviction": "hedged"
+    }
+  ]
+}

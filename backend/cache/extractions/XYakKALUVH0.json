@@ -1,0 +1,50 @@
+{
+  "prompt_version": "v3",
+  "model": "gemini-3.6-flash",
+  "predictions": [
+    {
+      "quote": "will Nifty50 go up? Yes it too will go up.",
+      "claim": "Nifty 50 will go up.",
+      "timestamp_seconds": 894,
+      "asset": "NIFTY50",
+      "stock_ticker": null,
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2026-06-20",
+      "conviction": "strong"
+    },
+    {
+      "quote": "if we consider US stocks, basically tech stocks are likely to do well.",
+      "claim": "US tech stocks (NASDAQ) are likely to perform well.",
+      "timestamp_seconds": 690,
+      "asset": "NASDAQ",
+      "stock_ticker": null,
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2026-06-20",
+      "conviction": "hedged"
+    },
+    {
+      "quote": "which market is going to benefit fundamentally I think it is the US markets",
+      "claim": "The US stock market (S&P 500) will benefit fundamentally in 2025.",
+      "timestamp_seconds": 878,
+      "asset": "SP500",
+      "stock_ticker": null,
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2025-12-31",
+      "conviction": "hedged"
+    },
+    {
+      "quote": "silver is going to go up. Okay. So this is a very likely scenario which might happen in the next 5 to 7 years.",
+      "claim": "Silver is likely to increase in price over the next 5 to 7 years.",
+      "timestamp_seconds": 1074,
+      "asset": "SILVER",
+      "stock_ticker": null,
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2030-06-20",
+      "conviction": "hedged"
+    }
+  ]
+}

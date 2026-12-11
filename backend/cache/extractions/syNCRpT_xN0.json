@@ -1,0 +1,39 @@
+{
+  "prompt_version": "v3",
+  "model": "gemini-3.6-flash",
+  "predictions": [
+    {
+      "quote": "even the India market is likely to go down because of recessionary concerns.",
+      "claim": "The Indian stock market is likely to decline due to recessionary concerns in the US.",
+      "timestamp_seconds": 187,
+      "asset": "NIFTY50",
+      "stock_ticker": null,
+      "direction": "down",
+      "target_value": null,
+      "deadline": "2026-03-30",
+      "conviction": "hedged"
+    },
+    {
+      "quote": "Will these stocks correct? The short answer looks like a yes.",
+      "claim": "US stock markets are expected to correct as a recession approaches in 2025-2026.",
+      "timestamp_seconds": 1032,
+      "asset": "SP500",
+      "stock_ticker": null,
+      "direction": "down",
+      "target_value": null,
+      "deadline": "2026-12-31",
+      "conviction": "hedged"
+    },
+    {
+      "quote": "Us is a very strong economy. Stock markets will rebound.",
+      "claim": "The US stock market will rebound over a 3-year investment horizon.",
+      "timestamp_seconds": 1054,
+      "asset": "SP500",
+      "stock_ticker": null,
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2028-03-30",
+      "conviction": "strong"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "prompt_version": "v3",
+  "model": "gemini-3.5-flash-lite",
+  "predictions": [
+    {
+      "quote": "17500 could be the next one... 17529 is R2 is what we can see right now",
+      "claim": "NIFTY50 will reach a target of 17500",
+      "timestamp_seconds": 1507,
+      "asset": "NIFTY50",
+      "stock_ticker": null,
+      "direction": "target_above",
+      "target_value": 17500.0,
+      "deadline": "2023-07-28",
+      "conviction": "hedged"
+    },
+    {
+      "quote": "2450 is achievable looking at the overall setup of this chart right now",
+      "claim": "Titan stock will reach 2450",
+      "timestamp_seconds": 0,
+      "asset": "STOCK",
+      "stock_ticker": "TITAN.NS",
+      "direction": "target_above",
+      "target_value": 2450.0,
+      "deadline": "2023-07-28",
+      "conviction": "hedged"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "prompt_version": "v3",
+  "model": "gemini-3.5-flash-lite",
+  "predictions": [
+    {
+      "quote": "once 25200 is taken out I feel we should go to all time higher",
+      "claim": "NIFTY50 will go to all-time highs once it crosses 25,200",
+      "timestamp_seconds": 939,
+      "asset": "NIFTY50",
+      "stock_ticker": null,
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2026-05-15",
+      "conviction": "hedged"
+    },
+    {
+      "quote": "Nifty will touch 26k abब्सोलटली will why not",
+      "claim": "NIFTY50 will touch 26,000",
+      "timestamp_seconds": 3192,
+      "asset": "NIFTY50",
+      "stock_ticker": null,
+      "direction": "target_above",
+      "target_value": 26000.0,
+      "deadline": "2026-05-15",
+      "conviction": "strong"
+    },
+    {
+      "quote": "Defence theme for a long term of course I have talked about this as well. Still my stand is the same.",
+      "claim": "Defense sector stocks will go up over the long term",
+      "timestamp_seconds": 0,
+      "asset": "STOCK",
+      "stock_ticker": "HAL.NS",
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2030-05-15",
+      "conviction": "strong"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "prompt_version": "v3",
+  "model": "gemini-3.6-flash",
+  "predictions": [
+    {
+      "quote": "mutual funds sips then you know what something like cams can give or continue to give good run up",
+      "claim": "CAMS stock is likely to continue its upward rally as mutual fund SIP inflows grow.",
+      "timestamp_seconds": 115,
+      "asset": "STOCK",
+      "stock_ticker": "CAMS.NS",
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2025-08-07",
+      "conviction": "hedged"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "prompt_version": "v3",
+  "model": "gemini-3.5-flash-lite",
+  "predictions": [
+    {
+      "quote": "if that is tackled by the management then I feel the stock can see some fresh air",
+      "claim": "Bandhan Bank stock will rise if the management tackles gross NPA numbers.",
+      "timestamp_seconds": 0,
+      "asset": "STOCK",
+      "stock_ticker": "BANDHANBNK.NS",
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2024-12-29",
+      "conviction": "hedged"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "prompt_version": "v3",
+  "model": "gemini-3.5-flash-lite",
+  "predictions": [
+    {
+      "quote": "Samuel Banner basically said that see boss, if you have own any assets, sell them in the year 1999, 2007, 2016, 2026, okay?",
+      "claim": "According to the Banner chart, investors should sell all assets in 2026.",
+      "timestamp_seconds": 28,
+      "asset": "SP500",
+      "stock_ticker": null,
+      "direction": "down",
+      "target_value": null,
+      "deadline": "2026-12-31",
+      "conviction": "strong"
+    },
+    {
+      "quote": "what he's saying in 2026 or regarding 2026 is that see boss, this is generally like a good year going, high prices are there and it is time to sell stocks.",
+      "claim": "It is time to sell stocks in 2026 as markets are at high prices.",
+      "timestamp_seconds": 128,
+      "asset": "SP500",
+      "stock_ticker": null,
+      "direction": "down",
+      "target_value": null,
+      "deadline": "2026-12-31",
+      "conviction": "strong"
+    },
+    {
+      "quote": "right now in the year 2026, we are witnessing very high inflation and this is unlikely to stop.",
+      "claim": "High inflation will continue throughout 2026 without stopping.",
+      "timestamp_seconds": 241,
+      "asset": "USDINR",
+      "stock_ticker": null,
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2026-12-31",
+      "conviction": "strong"
+    }
+  ]
+}

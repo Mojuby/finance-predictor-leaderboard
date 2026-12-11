@@ -1,0 +1,50 @@
+{
+  "prompt_version": "v3",
+  "model": "gemini-3.6-flash",
+  "predictions": [
+    {
+      "quote": "we are at a very young bull run what is the meaning of that it means that bull run has just started it is going to last for a fairly long period of time as for my understanding it could be one year one and a half two years",
+      "claim": "The Indian stock market is at the start of a bull run that will last for 1 to 2 years.",
+      "timestamp_seconds": 243,
+      "asset": "NIFTY50",
+      "stock_ticker": null,
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2025-06-30",
+      "conviction": "hedged"
+    },
+    {
+      "quote": "even if it goes to this resistance level which is like 3,000 now what is the total gain that you'll be making you can easily make like a 33% gain on something like HDFC AMC",
+      "claim": "HDFC AMC stock is capable of reaching its 3,000 rupee resistance level for a 33% gain.",
+      "timestamp_seconds": 1060,
+      "asset": "STOCK",
+      "stock_ticker": "HDFCAMC.NS",
+      "direction": "target_above",
+      "target_value": 3000.0,
+      "deadline": "2024-06-30",
+      "conviction": "hedged"
+    },
+    {
+      "quote": "even if it remotely becomes profitable there is a good chance that the stock price will double from here",
+      "claim": "Paytm stock price is likely to double if the company approaches profitability.",
+      "timestamp_seconds": 670,
+      "asset": "STOCK",
+      "stock_ticker": "PAYTM.NS",
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2025-06-30",
+      "conviction": "hedged"
+    },
+    {
+      "quote": "what is the amount of gain that you could make from a stock like HDFC bank so this is roughly 36%",
+      "claim": "HDFC Bank stock has technical upside potential of roughly 36%.",
+      "timestamp_seconds": 1163,
+      "asset": "STOCK",
+      "stock_ticker": "HDFCBANK.NS",
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2024-06-30",
+      "conviction": "hedged"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "prompt_version": "v3",
+  "model": "gemini-3.5-flash-lite",
+  "predictions": [
+    {
+      "quote": "I am going to talk about my target of nifty in 2027",
+      "claim": "I will talk about my target for Nifty in 2027.",
+      "timestamp_seconds": 511,
+      "asset": "NIFTY50",
+      "stock_ticker": null,
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2027-12-31",
+      "conviction": "strong"
+    }
+  ]
+}

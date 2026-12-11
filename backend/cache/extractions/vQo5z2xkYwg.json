@@ -1,0 +1,39 @@
+{
+  "prompt_version": "v3",
+  "model": "gemini-3.6-flash",
+  "predictions": [
+    {
+      "quote": "Indian rupee is likely to get stronger.",
+      "claim": "The Indian Rupee is likely to appreciate against the US Dollar.",
+      "timestamp_seconds": 41,
+      "asset": "USDINR",
+      "stock_ticker": null,
+      "direction": "down",
+      "target_value": null,
+      "deadline": "2024-09-25",
+      "conviction": "hedged"
+    },
+    {
+      "quote": "banking stocks are likely to do well.",
+      "claim": "Indian banking stocks are likely to perform well.",
+      "timestamp_seconds": 467,
+      "asset": "NIFTY_BANK",
+      "stock_ticker": null,
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2024-09-25",
+      "conviction": "hedged"
+    },
+    {
+      "quote": "it looks like that the year 2024 and 2025 are going to be good years for the stock investing.",
+      "claim": "The Indian stock market is expected to perform well during 2024 and 2025.",
+      "timestamp_seconds": 1103,
+      "asset": "NIFTY50",
+      "stock_ticker": null,
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2025-12-31",
+      "conviction": "hedged"
+    }
+  ]
+}

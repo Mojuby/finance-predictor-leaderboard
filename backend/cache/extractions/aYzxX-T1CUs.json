@@ -1,0 +1,17 @@
+{
+  "prompt_version": "v3",
+  "model": "gemini-3.6-flash",
+  "predictions": [
+    {
+      "quote": "A fundamental truth that is definitely happening is that the US is losing its Edge and the US dollar is on a downfall",
+      "claim": "The US dollar is on a downfall.",
+      "timestamp_seconds": 834,
+      "asset": "USDINR",
+      "stock_ticker": null,
+      "direction": "down",
+      "target_value": null,
+      "deadline": "2023-04-01",
+      "conviction": "strong"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "prompt_version": "v3",
+  "model": "gemini-3.5-flash-lite",
+  "predictions": [
+    {
+      "quote": "26,000 before end of 2026. [snorts] And it looks like that may turn out to be true.",
+      "claim": "NIFTY50 will reach 26,000 before the end of 2026.",
+      "timestamp_seconds": 62,
+      "asset": "NIFTY50",
+      "stock_ticker": null,
+      "direction": "target_above",
+      "target_value": 26000.0,
+      "deadline": "2026-12-31",
+      "conviction": "strong"
+    },
+    {
+      "quote": "given the current situation, there are great chances that the war may not aggravate... and because of that, Brent crude is falling.",
+      "claim": "Crude oil is going down due to easing war concerns.",
+      "timestamp_seconds": 1838,
+      "asset": "CRUDE_OIL",
+      "stock_ticker": null,
+      "direction": "down",
+      "target_value": null,
+      "deadline": "2027-11-12",
+      "conviction": "hedged"
+    },
+    {
+      "quote": "FIIs again start pulling money into this stock, you know, what can happen. So I believe that this is very important. It's a liquidity driven rally right now that you can see.",
+      "claim": "HDFC Bank stock will go up due to FII inflows in a liquidity-driven rally.",
+      "timestamp_seconds": 2024,
+      "asset": "STOCK",
+      "stock_ticker": "HDFCBANK.NS",
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2027-11-12",
+      "conviction": "hedged"
+    }
+  ]
+}

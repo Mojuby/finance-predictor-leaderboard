@@ -1,0 +1,28 @@
+{
+  "prompt_version": "v3",
+  "model": "gemini-3.6-flash",
+  "predictions": [
+    {
+      "quote": "So if we actually analyze the market, this is unlikely to happen. So most likely we will stop somewhere around here.",
+      "claim": "Nifty 50 is unlikely to fall more than 20% and is near a bottom.",
+      "timestamp_seconds": 410,
+      "asset": "NIFTY50",
+      "stock_ticker": null,
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2025-11-20",
+      "conviction": "hedged"
+    },
+    {
+      "quote": "There is a very high chance of D-Mart getting correct.",
+      "claim": "DMart stock is likely to undergo a price correction.",
+      "timestamp_seconds": 704,
+      "asset": "STOCK",
+      "stock_ticker": "DMART.NS",
+      "direction": "down",
+      "target_value": null,
+      "deadline": "2025-02-18",
+      "conviction": "hedged"
+    }
+  ]
+}

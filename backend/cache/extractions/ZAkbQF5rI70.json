@@ -1,0 +1,28 @@
+{
+  "prompt_version": "v3",
+  "model": "gemini-3.6-flash",
+  "predictions": [
+    {
+      "quote": "can it fall to 17,000 15,000 maybe in the short term",
+      "claim": "Nifty 50 could fall to 17,000 in the short term.",
+      "timestamp_seconds": 1137,
+      "asset": "NIFTY50",
+      "stock_ticker": null,
+      "direction": "target_below",
+      "target_value": 17000.0,
+      "deadline": "2023-05-19",
+      "conviction": "hedged"
+    },
+    {
+      "quote": "we are close to a rally this is the Viewpoint with which I'm operating",
+      "claim": "Nifty 50 is close to entering a market rally.",
+      "timestamp_seconds": 1151,
+      "asset": "NIFTY50",
+      "stock_ticker": null,
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2023-05-19",
+      "conviction": "hedged"
+    }
+  ]
+}

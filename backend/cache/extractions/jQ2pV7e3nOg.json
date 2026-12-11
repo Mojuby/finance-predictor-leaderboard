@@ -1,0 +1,17 @@
+{
+  "prompt_version": "v3",
+  "model": "gemini-3.6-flash",
+  "predictions": [
+    {
+      "quote": "I do feel potential in Indian stocks I do feel it is going to do well",
+      "claim": "Indian stock markets are likely to perform well over the long term.",
+      "timestamp_seconds": 960,
+      "asset": "NIFTY50",
+      "stock_ticker": null,
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2026-02-14",
+      "conviction": "hedged"
+    }
+  ]
+}

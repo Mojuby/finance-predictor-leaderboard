@@ -1,0 +1,39 @@
+{
+  "prompt_version": "v3",
+  "model": "gemini-3.5-flash-lite",
+  "predictions": [
+    {
+      "quote": "all in all what I can say is 25,000 ideally should act as a very strong support",
+      "claim": "NIFTY50 will find strong support around the 25,000 level.",
+      "timestamp_seconds": 894,
+      "asset": "NIFTY50",
+      "stock_ticker": null,
+      "direction": "target_above",
+      "target_value": 25000.0,
+      "deadline": "2024-12-31",
+      "conviction": "hedged"
+    },
+    {
+      "quote": "just in case if it breaks then the next level to look out for will be 24,750",
+      "claim": "If NIFTY50 breaks 25,000, the next support level will be 24,750.",
+      "timestamp_seconds": 929,
+      "asset": "NIFTY50",
+      "stock_ticker": null,
+      "direction": "target_below",
+      "target_value": 24750.0,
+      "deadline": "2024-12-31",
+      "conviction": "hedged"
+    },
+    {
+      "quote": "could go up till this previous swing High also and previous swing high is around 81",
+      "claim": "Crude oil prices could rise to around 81.",
+      "timestamp_seconds": 815,
+      "asset": "CRUDE_OIL",
+      "stock_ticker": null,
+      "direction": "target_above",
+      "target_value": 81.0,
+      "deadline": "2025-01-01",
+      "conviction": "hedged"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "prompt_version": "v3",
+  "model": "gemini-3.5-flash-lite",
+  "predictions": [
+    {
+      "quote": "if it sustains above the R2 23,800 could be the next Target",
+      "claim": "Nifty 50 will reach the target of 23,800 if it sustains above R2",
+      "timestamp_seconds": 798,
+      "asset": "NIFTY50",
+      "stock_ticker": null,
+      "direction": "target_above",
+      "target_value": 23800.0,
+      "deadline": "2025-06-03",
+      "conviction": "hedged"
+    },
+    {
+      "quote": "if BJP comes up with good majority I'm sure that the next five years are going to be very nice for the stock market",
+      "claim": "Nifty 50 will go up over the next 5 years if BJP gets a good majority",
+      "timestamp_seconds": 0,
+      "asset": "NIFTY50",
+      "stock_ticker": null,
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2029-06-03",
+      "conviction": "strong"
+    },
+    {
+      "quote": "if NDA actually goes beyond 400 I I definitely feel in that case we can see a fresh leg of rally in Nifty tomorrow and it can actually go closer to the 23,800 Mark",
+      "claim": "Nifty 50 will rally towards 23,800 if NDA wins more than 400 seats",
+      "timestamp_seconds": 0,
+      "asset": "NIFTY50",
+      "stock_ticker": null,
+      "direction": "target_above",
+      "target_value": 23800.0,
+      "deadline": "2024-06-04",
+      "conviction": "hedged"
+    }
+  ]
+}

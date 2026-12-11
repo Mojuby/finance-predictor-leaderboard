@@ -1,0 +1,28 @@
+{
+  "prompt_version": "v3",
+  "model": "gemini-3.5-flash-lite",
+  "predictions": [
+    {
+      "quote": "I personally feel that it breaking at the upper end is way more possible",
+      "claim": "The Nifty India Defense Index will break out at the upper end of its VCP pattern.",
+      "timestamp_seconds": 412,
+      "asset": "STOCK",
+      "stock_ticker": "NIFTY-DEFENSE.NS",
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2027-12-03",
+      "conviction": "hedged"
+    },
+    {
+      "quote": "Even if the market cools off a little bit, that will be like a healthy correction before we start the northward journey again.",
+      "claim": "NIFTY50 will resume its northward journey after a healthy correction.",
+      "timestamp_seconds": 0,
+      "asset": "NIFTY50",
+      "stock_ticker": null,
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2027-12-03",
+      "conviction": "hedged"
+    }
+  ]
+}

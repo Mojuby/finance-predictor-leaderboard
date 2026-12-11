@@ -1,0 +1,28 @@
+{
+  "prompt_version": "v3",
+  "model": "gemini-3.6-flash",
+  "predictions": [
+    {
+      "quote": "people are predicting that we will reach to 15,000 Nifty etc etc no doubt about that we very well might",
+      "claim": "Nifty 50 might correct down to the 15,000 level.",
+      "timestamp_seconds": 106,
+      "asset": "NIFTY50",
+      "stock_ticker": null,
+      "direction": "target_below",
+      "target_value": 15000.0,
+      "deadline": "2023-02-15",
+      "conviction": "hedged"
+    },
+    {
+      "quote": "what will happen in the next four years so again the stock price is likely to double from this point",
+      "claim": "Hindustan Unilever stock price is likely to double over the next four years.",
+      "timestamp_seconds": 785,
+      "asset": "STOCK",
+      "stock_ticker": "HINDUNILVR.NS",
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2026-02-15",
+      "conviction": "hedged"
+    }
+  ]
+}

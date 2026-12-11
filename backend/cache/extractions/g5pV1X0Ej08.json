@@ -1,0 +1,17 @@
+{
+  "prompt_version": "v3",
+  "model": "gemini-3.6-flash",
+  "predictions": [
+    {
+      "quote": "going forward there is a very high likelihood that the markets are going to correct because there is correction that is happening in the bond market and it will get reflected in the equity Market",
+      "claim": "The stock market is likely to experience a correction going forward due to spillovers from the bond market.",
+      "timestamp_seconds": 874,
+      "asset": "NIFTY50",
+      "stock_ticker": null,
+      "direction": "down",
+      "target_value": null,
+      "deadline": "2023-05-31",
+      "conviction": "hedged"
+    }
+  ]
+}

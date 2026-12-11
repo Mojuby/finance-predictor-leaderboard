@@ -1,0 +1,50 @@
+{
+  "prompt_version": "v3",
+  "model": "gemini-3.5-flash-lite",
+  "predictions": [
+    {
+      "quote": "Nifty is nowhere showing signs of bearishness could there be a minor pullback possible why not but will it lead to an absolute downturn I don't believe so",
+      "claim": "Nifty 50 will not experience an absolute downturn and its upward trajectory is intact.",
+      "timestamp_seconds": 717,
+      "asset": "NIFTY50",
+      "stock_ticker": null,
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2024-06-08",
+      "conviction": "hedged"
+    },
+    {
+      "quote": "once it breaks the all-time highs and once it sustains it is going to be really exciting there are great chances that it will just go beyond the all-time highs and that is what everyone is expecting",
+      "claim": "Nifty 50 will break and go beyond its all-time high values.",
+      "timestamp_seconds": 997,
+      "asset": "NIFTY50",
+      "stock_ticker": null,
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2024-06-08",
+      "conviction": "hedged"
+    },
+    {
+      "quote": "I personally believe that the put side is way stronger than the call side and that is the reason why I feel that yes there are chances that Nifty might continue in the upward trajectory",
+      "claim": "Nifty 50 will continue in an upward trajectory.",
+      "timestamp_seconds": 1134,
+      "asset": "NIFTY50",
+      "stock_ticker": null,
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2024-06-08",
+      "conviction": "hedged"
+    },
+    {
+      "quote": "my personal opinion is that stock may see some resistance around 800",
+      "claim": "Paytm stock will face strong resistance around the 800 level.",
+      "timestamp_seconds": 1128,
+      "asset": "STOCK",
+      "stock_ticker": "PAYTM.NS",
+      "direction": "target_below",
+      "target_value": 800.0,
+      "deadline": "2024-06-08",
+      "conviction": "hedged"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "prompt_version": "v3",
+  "model": "gemini-3.5-flash-lite",
+  "predictions": [
+    {
+      "quote": "typically as per the rounding top pattern if this is broken then whatever is this height that can get duplicated right here and this could be a possible one with 21,400",
+      "claim": "NIFTY50 could fall to 21400 based on the rounding top pattern.",
+      "timestamp_seconds": 495,
+      "asset": "NIFTY50",
+      "stock_ticker": null,
+      "direction": "target_below",
+      "target_value": 21400.0,
+      "deadline": "2025-03-13",
+      "conviction": "hedged"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "prompt_version": "v3",
+  "model": "gemini-3.8-flash",
+  "predictions": [
+    {
+      "quote": "And if you check my last video, I categorically said that this looks like a V-shaped recovery. I still believe it, right?",
+      "claim": "QQQ (NASDAQ) will see a V-shaped recovery from its recent correction.",
+      "timestamp_seconds": 528,
+      "asset": "NASDAQ",
+      "stock_ticker": null,
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2027-03-06",
+      "conviction": "strong"
+    },
+    {
+      "quote": "My belief is that hey, from we are sitting in 2026 and by 2030, if you put like 100 units of money here, by 2030 this will become 200 units of money... in this entire journey, we will be able to double our money in the next four, four and a half years. That's my estimate, okay?",
+      "claim": "The tech market will double your money between 2026 and 2030.",
+      "timestamp_seconds": 200,
+      "asset": "NASDAQ",
+      "stock_ticker": null,
+      "direction": "up",
+      "target_value": null,
+      "deadline": "2030-12-31",
+      "conviction": "hedged"
+    }
+  ]
+}
