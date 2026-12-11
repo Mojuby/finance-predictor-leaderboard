@@ -29,6 +29,10 @@ finance-predictor-leaderboard/
 
 ## Run it (Windows)
 
+**Easiest:** after adding your keys to `backend/.env`, double-click `refresh.bat`. It sets up Python the first time, runs the tracker, and publishes the results.
+
+Or by hand:
+
 ```
 cd backend
 python -m venv venv
