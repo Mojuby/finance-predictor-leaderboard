@@ -8,6 +8,7 @@ A public leaderboard of how often finance YouTubers' market calls actually came 
 2. Fetches the timestamped transcript.
 3. Gemini extracts only falsifiable calls: an asset, a direction or price level, and a deadline. Output is forced into a fixed JSON schema.
 4. Python (not the LLM) checks each call against Yahoo Finance closing prices. Deadlines that haven't passed are marked pending and don't count.
+   Each creator's accuracy is shown next to what "always say it'll go up" would have scored on the same assets and dates, since markets mostly rose in 2022–2025.
 5. Writes `frontend/leaderboard_data.json`. The site is a static page that reads that file.
 
 ## Structure
@@ -18,7 +19,7 @@ finance-predictor-leaderboard/
 ├── backend/
 │   ├── tracker.py                ← the pipeline
 │   ├── scoring.py                ← deterministic scoring (no network)
-│   ├── creators.json             ← who to track (YouTube @handles)
+│   ├── creators.json             ← the 11 creators tracked (@handle or channel_id)
 │   ├── requirements.txt
 │   ├── .env.example              ← copy to .env and add your keys
 │   └── cache/extractions/        ← saved Gemini results, so reruns are cheap

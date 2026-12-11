@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Prediction Tracker</title>
-    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
-    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
-    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react@18.3.1/umd/react.production.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js"></script>
+    <script src="https://unpkg.com/@babel/standalone@7.24.7/babel.min.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;600;700;900&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -405,6 +405,20 @@
                 grid-template-columns: 1fr;
             }
         }
+        .back-link { display: inline-block; margin: 1.5rem 0 0; font-family: 'Inter', sans-serif; font-size: 0.9rem; color: var(--accent); cursor: pointer; text-decoration: none; }
+        .back-link:hover { text-decoration: underline; }
+        .card-header { cursor: pointer; }
+        .edge { font-family: 'IBM Plex Mono', monospace; font-size: 0.8rem; margin-top: 0.35rem; }
+        .edge.pos { color: var(--green); } .edge.neg { color: var(--accent); }
+        .detail-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 1rem; margin: 1.5rem 0 2rem; }
+        .detail-stat { border: 1px solid #ccc; padding: 1rem; text-align: center; background: rgba(255,255,255,0.5); }
+        .detail-stat b { display: block; font-size: 1.8rem; font-weight: 900; }
+        .detail-stat span { font-family: 'Inter', sans-serif; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: #666; }
+        .tabs { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
+        .tab { font-family: 'Inter', sans-serif; font-size: 0.85rem; padding: 0.4rem 0.9rem; border: 1px solid #1a1a1a; background: transparent; cursor: pointer; color: inherit; }
+        .tab.active { background: #1a1a1a; color: #fff; }
+        .explain a { color: var(--accent); }
+        .explain { font-family: 'Inter', sans-serif; font-size: 0.9rem; color: #555; line-height: 1.6; max-width: 46rem; }
     </style>
 </head>
 <body>
@@ -417,14 +431,34 @@
         const num = (v) => v === null || v === undefined ? '—' : Number(v).toLocaleString('en-US', { maximumFractionDigits: 2 });
         const scoreClass = (s) => s.status !== 'scored' ? 'neutral' : s.score >= 75 ? 'high' : s.score >= 50 ? 'medium' : 'low';
         const itemClass = (s) => s.status !== 'scored' ? 'neutral' : s.score >= 75 ? 'accurate' : s.score >= 50 ? 'partial' : 'inaccurate';
-        const rankClass = (i) => ['gold', 'silver', 'bronze'][i] || '';
+        const rankClass = (r) => ['', 'gold', 'silver', 'bronze'][r] || '';
+        const signed = (v) => v === null || v === undefined ? '—' : `${v > 0 ? '+' : ''}${v}`;
+
+        function useRoute() {
+            const read = () => window.location.hash.replace(/^#\/?/, '');
+            const [route, setRoute] = useState(read());
+            useEffect(() => {
+                const on = () => { setRoute(read()); window.scrollTo(0, 0); };
+                window.addEventListener('hashchange', on);
+                return () => window.removeEventListener('hashchange', on);
+            }, []);
+            return route;
+        }
 
         function describeCall(p) {
             const asset = p.asset === 'STOCK' ? p.stock_ticker : p.asset.replace('_', ' ');
-            if (p.direction === 'up') return `${asset} higher by ${fmtDate(p.deadline)}`;
-            if (p.direction === 'down') return `${asset} lower by ${fmtDate(p.deadline)}`;
-            const op = p.direction === 'target_above' ? '≥' : '≤';
-            return `${asset} ${op} ${num(p.target_value)} by ${fmtDate(p.deadline)}`;
+            const by = `by ${fmtDate(p.deadline)}`;
+            switch (p.direction) {
+                case 'up': return `${asset} higher ${by}`;
+                case 'down': return `${asset} lower ${by}`;
+                case 'target_above': return `${asset} reaches ${num(p.target_value)} ${by}`;
+                case 'target_below': return `${asset} falls to ${num(p.target_value)} ${by}`;
+                case 'stays_above': return `${asset} stays above ${num(p.target_value)} until ${fmtDate(p.deadline)}`;
+                case 'stays_below': return `${asset} stays below ${num(p.target_value)} until ${fmtDate(p.deadline)}`;
+                case 'crash': return `${asset} crashes 20%+ ${by}`;
+                case 'no_crash': return `No 20%+ crash in ${asset} ${by}`;
+                default: return asset;
+            }
         }
 
         function PredictionCard({ item }) {
@@ -439,8 +473,8 @@
                         <div className="prediction-date">{fmtDate(video.published_at)}</div>
                     </div>
                     <blockquote className="prediction-claim">"{p.claim}"</blockquote>
+                    {p.quote && p.quote !== p.claim && <div className="original-quote">At {p.timestamp}: “{p.quote}”</div>}
                     {p.conviction === 'hedged' && <div className="original-quote" style={{ fontStyle: 'normal', fontWeight: 600 }}>Hedged call (“could / might / likely”)</div>}
-                    {p.quote && p.quote !== p.claim && <div className="original-quote">Said: “{p.quote}”</div>}
                     <div className="outcome-grid">
                         <div className="outcome-item">
                             <div className="outcome-label">The call</div>
@@ -465,11 +499,106 @@
             );
         }
 
+        function CreatorPage({ c, rank }) {
+            const [tab, setTab] = useState('resolved');
+            const groups = {
+                resolved: c.predictions.filter(x => x.score.status === 'scored'),
+                pending: c.predictions.filter(x => x.score.status === 'pending'),
+                unverifiable: c.predictions.filter(x => x.score.status === 'unverifiable'),
+                all: c.predictions,
+            };
+            const list = groups[tab];
+            return (
+                <div className="container">
+                    <a className="back-link" href="#/">← All creators</a>
+                    <section className="intro-section">
+                        <h2 className="intro-title">{rank ? `#${rank} · ` : ''}{c.creator_name}</h2>
+                        <p className="explain">
+                            <a href={c.channel_url} target="_blank" rel="noopener noreferrer">YouTube channel</a> · {c.videos_checked} market videos checked
+                            {!c.ranked && ' · not ranked yet (needs at least 3 resolved calls)'}
+                        </p>
+                    </section>
+                    <div className="detail-stats">
+                        <div className="detail-stat"><b>{c.average_score ?? '—'}</b><span>Accuracy</span></div>
+                        <div className="detail-stat"><b>{c.baseline_score ?? '—'}</b><span>“Always up” on same calls</span></div>
+                        <div className="detail-stat"><b className={c.edge > 0 ? 'edge pos' : c.edge < 0 ? 'edge neg' : ''} style={{ fontSize: '1.8rem' }}>{signed(c.edge)}</b><span>Edge vs “always up”</span></div>
+                        <div className="detail-stat"><b>{c.resolved}</b><span>Resolved</span></div>
+                        <div className="detail-stat"><b>{c.pending}</b><span>Pending</span></div>
+                    </div>
+                    <div className="tabs">
+                        {['resolved', 'pending', 'unverifiable', 'all'].map(t => (
+                            <button key={t} className={`tab ${tab === t ? 'active' : ''}`} onClick={() => setTab(t)}>
+                                {t[0].toUpperCase() + t.slice(1)} ({groups[t].length})
+                            </button>
+                        ))}
+                    </div>
+                    {list.length === 0 && <p className="empty-state">Nothing here yet.</p>}
+                    {list.map((item, j) => <PredictionCard key={j} item={item} />)}
+                </div>
+            );
+        }
+
+        function Leaderboard({ board, data }) {
+            const totalResolved = board.reduce((a, c) => a + (c.resolved || 0), 0);
+            const totalCalls = board.reduce((a, c) => a + (c.predictions?.length || 0), 0);
+            let rank = 0;
+            return (
+                <div className="container">
+                    <section className="intro-section">
+                        <h2 className="intro-title">Did the market calls come true?</h2>
+                        <p className="intro-text">
+                            We pull market predictions from finance YouTubers' videos, pin each one to the moment it was said,
+                            and check it against what prices actually did by the creator's own deadline.
+                            Calls whose deadline hasn't passed are pending and don't count yet.
+                        </p>
+                    </section>
+
+                    {board.length > 0 && (
+                        <div className="stats-bar">
+                            <div className="stat-item"><span className="stat-value">{board.length}</span><span className="stat-label">Creators</span></div>
+                            <div className="stat-item"><span className="stat-value">{totalCalls}</span><span className="stat-label">Calls found</span></div>
+                            <div className="stat-item"><span className="stat-value">{totalResolved}</span><span className="stat-label">Calls resolved</span></div>
+                        </div>
+                    )}
+
+                    <section className="leaderboard-section">
+                        <h2 className="section-header">Accuracy Rankings</h2>
+                        {board.length === 0 && <div className="empty-state">No results published yet. The first data run hasn't been pushed.</div>}
+                        {board.map((c) => {
+                            const r = c.ranked ? ++rank : null;
+                            return (
+                                <div key={c.channel_id} className="creator-card">
+                                    <a className="card-header" href={`#/creator/${c.channel_id}`} style={{ color: 'inherit', textDecoration: 'none' }}>
+                                        <div className={`rank-badge ${rankClass(r)}`}>{r ?? '–'}</div>
+                                        <div className="creator-info">
+                                            <h3 className="creator-name">{c.creator_name}</h3>
+                                            <div className="creator-stats">
+                                                {c.resolved} resolved · {c.pending} pending
+                                                {!c.ranked && ' · not enough resolved calls to rank'}
+                                            </div>
+                                            {c.edge !== null && c.edge !== undefined && (
+                                                <div className={`edge ${c.edge > 0 ? 'pos' : c.edge < 0 ? 'neg' : ''}`}>
+                                                    {signed(c.edge)} vs “always up” ({c.baseline_score})
+                                                </div>
+                                            )}
+                                        </div>
+                                        <div className="score-display">
+                                            <span className="score-value">{c.average_score ?? '—'}</span>
+                                            <span className="score-label">Accuracy</span>
+                                        </div>
+                                    </a>
+                                </div>
+                            );
+                        })}
+                    </section>
+                </div>
+            );
+        }
+
         function App() {
             const [data, setData] = useState(null);
             const [error, setError] = useState(false);
-            const [expanded, setExpanded] = useState(null);
-            const [showAll, setShowAll] = useState({});
+            const route = useRoute();
 
             useEffect(() => {
                 fetch('./leaderboard_data.json', { cache: 'no-store' })
@@ -478,91 +607,33 @@
                     .catch(() => setError(true));
             }, []);
 
-            if (!data && !error) {
-                return <div className="empty-state" style={{ paddingTop: '40vh' }}>Loading…</div>;
-            }
+            if (!data && !error) return <div className="empty-state" style={{ paddingTop: '40vh' }}>Loading…</div>;
 
             const board = data?.leaderboard || [];
-            const totalResolved = board.reduce((a, c) => a + (c.resolved || 0), 0);
-            const totalCalls = board.reduce((a, c) => a + (c.predictions?.length || 0), 0);
+            const m = route.match(/^creator\/(.+)$/);
+            const ranked = board.filter(c => c.ranked);
+            const creator = m && board.find(c => c.channel_id === m[1]);
+            const rank = creator && creator.ranked ? ranked.indexOf(creator) + 1 : null;
 
             return (
                 <div>
                     <header className="masthead">
                         <div className="masthead-subtitle">The Financial Forecast Ledger</div>
-                        <h1 className="masthead-title">Prediction Tracker</h1>
+                        <h1 className="masthead-title"><a href="#/" style={{ color: 'inherit', textDecoration: 'none' }}>Prediction Tracker</a></h1>
                         <div className="masthead-date">
                             {data?.generated_at ? `Updated ${fmtDate(data.generated_at)}` : 'Awaiting first data run'}
                         </div>
                     </header>
 
-                    <div className="container">
-                        <section className="intro-section">
-                            <h2 className="intro-title">Did the market calls come true?</h2>
-                            <p className="intro-text">
-                                We pull market predictions from finance YouTubers' videos, pin each one to the moment it was said,
-                                and check it against what prices actually did by the creator's own deadline.
-                                Calls whose deadline hasn't passed are marked pending and don't count yet.
-                            </p>
-                        </section>
-
-                        {board.length > 0 && (
-                            <div className="stats-bar">
-                                <div className="stat-item"><span className="stat-value">{board.length}</span><span className="stat-label">Creators</span></div>
-                                <div className="stat-item"><span className="stat-value">{totalCalls}</span><span className="stat-label">Calls found</span></div>
-                                <div className="stat-item"><span className="stat-value">{totalResolved}</span><span className="stat-label">Calls resolved</span></div>
-                            </div>
-                        )}
-
-                        <section className="leaderboard-section">
-                            <h2 className="section-header">Accuracy Rankings</h2>
-
-                            {(error || board.length === 0) && (
-                                <div className="empty-state">
-                                    No results published yet. The first data run hasn't been pushed.
-                                </div>
-                            )}
-
-                            {board.map((c, i) => {
-                                const list = showAll[i] ? c.predictions : c.predictions.slice(0, 6);
-                                return (
-                                    <div key={c.channel_id} className="creator-card">
-                                        <div className="card-header" onClick={() => setExpanded(expanded === i ? null : i)}>
-                                            <div className={`rank-badge ${c.ranked ? rankClass(i) : ''}`}>{c.ranked ? i + 1 : '–'}</div>
-                                            <div className="creator-info">
-                                                <h3 className="creator-name">{c.creator_name}</h3>
-                                                <div className="creator-stats">
-                                                    {c.resolved} resolved · {c.pending} pending · {c.unverifiable} unverifiable
-                                                    {!c.ranked && ' · not enough resolved calls to rank'}
-                                                </div>
-                                            </div>
-                                            <div className="score-display">
-                                                <span className="score-value">{c.average_score ?? '—'}</span>
-                                                <span className="score-label">Accuracy</span>
-                                            </div>
-                                        </div>
-                                        <div className={`predictions-container ${expanded === i ? 'expanded' : ''}`}>
-                                            <h4 style={{ marginBottom: '1.5rem', fontSize: '1.2rem', fontWeight: 700 }}>Prediction History</h4>
-                                            {c.predictions.length === 0 && <p className="empty-state">No falsifiable predictions found in the videos checked.</p>}
-                                            {list.map((item, j) => <PredictionCard key={j} item={item} />)}
-                                            {c.predictions.length > 6 && (
-                                                <div className="empty-state" style={{ padding: '1rem', cursor: 'pointer' }}
-                                                     onClick={() => setShowAll({ ...showAll, [i]: !showAll[i] })}>
-                                                    {showAll[i] ? 'Show fewer' : `Show all ${c.predictions.length} predictions`}
-                                                </div>
-                                            )}
-                                        </div>
-                                    </div>
-                                );
-                            })}
-                        </section>
-                    </div>
+                    {creator ? <CreatorPage key={creator.channel_id} c={creator} rank={rank} /> : <Leaderboard board={board} data={data} />}
 
                     <footer className="footer">
-                        <p><strong>Methodology:</strong> A language model ({data?.model || 'Gemini'}) extracts only calls with an asset,
-                            a direction or price level, and a timeframe. Scoring is plain arithmetic on Yahoo Finance closing prices:
-                            direction calls score 100 or 0; price targets score 100 if reached before the deadline, with partial credit
-                            for misses within 15%. Creators need at least 3 resolved calls to be ranked.</p>
+                        <p><strong>How it's scored:</strong> a language model ({data?.model || 'Gemini'}) pulls out each creator's own calls on
+                            a tradable asset, with the exact moment they said it. Plain arithmetic on Yahoo Finance prices then decides each one:
+                            direction and “stays above/below” calls are right or wrong; price targets score 100 if reached before the deadline,
+                            with partial credit for misses within 15%. Creators need 3 resolved calls to be ranked.</p>
+                        <p style={{ marginTop: '0.5rem' }}><strong>“Always up”</strong> is what someone would have scored by simply saying
+                            “it'll go up” for the same assets and dates. Markets rose most of 2022–2025, so beating that number is what shows real skill.</p>
                         <p style={{ marginTop: '0.5rem' }}>Automated extraction can misread a video. Every entry links to the exact moment so you can check it yourself. Not investment advice.</p>
                     </footer>
                 </div>

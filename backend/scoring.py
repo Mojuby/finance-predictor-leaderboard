@@ -23,6 +23,14 @@ ASSET_TICKERS = {
     "CRUDE_OIL": "CL=F",
 }
 
+# Companies that changed their listed ticker after a creator talked about them.
+TICKER_ALIASES = {
+    "ZOMATO.NS": "ETERNAL.NS",  # Zomato Ltd renamed Eternal Ltd in 2025
+}
+
+# A fall of at least this much from the start of the window counts as a "crash".
+CRASH_DRAWDOWN = 0.20
+
 # Misses within this % of the target still earn partial credit (linearly).
 PARTIAL_CREDIT_BAND = 0.15
 
@@ -30,13 +38,14 @@ PARTIAL_CREDIT_BAND = 0.15
 def resolve_ticker(pred: Dict) -> Optional[str]:
     asset = (pred.get("asset") or "").upper()
     if asset == "STOCK":
-        return (pred.get("stock_ticker") or "").strip() or None
+        t = (pred.get("stock_ticker") or "").strip().upper() or None
+        return TICKER_ALIASES.get(t, t)
     return ASSET_TICKERS.get(asset)
 
 
 def score_prediction(pred: Dict, prices: Optional[pd.Series], made_on: date, today: date) -> Dict:
     """
-    pred keys: direction ('up'|'down'|'target_above'|'target_below'),
+    pred keys: direction ('up'|'down'|'target_above'|'target_below'|'stays_above'|'stays_below'|'crash'|'no_crash'),
                target_value (float|None), deadline ('YYYY-MM-DD')
     prices:    daily close series indexed by date (tz-naive)
     Returns a dict with status: 'scored' | 'pending' | 'unverifiable'.
@@ -64,7 +73,13 @@ def score_prediction(pred: Dict, prices: Optional[pd.Series], made_on: date, tod
     direction = pred.get("direction")
     target = pred.get("target_value")
     facts = {"start_value": round(start, 2), "end_value": round(end, 2),
-             "high": round(hi, 2), "low": round(lo, 2), "change_pct": round(move, 2)}
+             "high": round(hi, 2), "low": round(lo, 2), "change_pct": round(move, 2),
+             # What "it will go up" would have scored on the same asset and dates.
+             "baseline_up_correct": end > start}
+
+    def binary(correct: bool, explanation: str) -> Dict:
+        return {"status": "scored", "score": 100 if correct else 0,
+                "verdict": "Correct" if correct else "Wrong", "explanation": explanation, **facts}
 
     if direction in ("up", "down"):
         correct = (end > start) if direction == "up" else (end < start)
@@ -72,6 +87,22 @@ def score_prediction(pred: Dict, prices: Optional[pd.Series], made_on: date, tod
                 "verdict": "Correct" if correct else "Wrong",
                 "explanation": f"Called {direction}; moved {move:+.1f}% "
                                f"({start:,.2f} → {end:,.2f}) by {deadline}", **facts}
+
+    if direction in ("stays_above", "stays_below") and target:
+        target = float(target)
+        if direction == "stays_above":
+            return binary(lo >= target, f"Said it would stay above {target:,.2f}; lowest point was {lo:,.2f} "
+                                        f"(started at {start:,.2f}) before {deadline}")
+        return binary(hi <= target, f"Said it would stay below {target:,.2f}; highest point was {hi:,.2f} "
+                                    f"(started at {start:,.2f}) before {deadline}")
+
+    if direction in ("crash", "no_crash"):
+        drawdown = (start - lo) / start
+        crashed = drawdown >= CRASH_DRAWDOWN
+        correct = crashed if direction == "crash" else not crashed
+        what = "a crash" if direction == "crash" else "no crash"
+        return binary(correct, f"Called {what} (a fall of {CRASH_DRAWDOWN:.0%}+); worst fall was "
+                               f"{drawdown:.1%} ({start:,.2f} → low of {lo:,.2f}) by {deadline}")
 
     if direction in ("target_above", "target_below") and target:
         target = float(target)
@@ -98,10 +129,16 @@ def _unverifiable(reason: str) -> Dict:
 
 def aggregate(scored_items, min_resolved: int = 3) -> Dict:
     """Average only resolved predictions; refuse to rank on tiny samples."""
-    scores = [p["score"]["score"] for p in scored_items if p["score"]["status"] == "scored"]
+    scored = [p["score"] for p in scored_items if p["score"]["status"] == "scored"]
+    scores = [s["score"] for s in scored]
+    baseline = [100 if s.get("baseline_up_correct") else 0 for s in scored]
     statuses = [p["score"]["status"] for p in scored_items]
+    avg = round(sum(scores) / len(scores), 1) if scores else None
+    base = round(sum(baseline) / len(baseline), 1) if baseline else None
     return {
-        "average_score": round(sum(scores) / len(scores), 1) if scores else None,
+        "average_score": avg,
+        "baseline_score": base,
+        "edge": round(avg - base, 1) if scores else None,
         "resolved": len(scores),
         "pending": statuses.count("pending"),
         "unverifiable": statuses.count("unverifiable"),

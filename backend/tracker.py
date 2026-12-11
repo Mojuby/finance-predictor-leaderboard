@@ -49,7 +49,7 @@ MAX_TRANSCRIPT_CHARS = 120_000
 CREATORS_FILE = HERE / "creators.json"
 CACHE_DIR = HERE / "cache"
 OUTPUT_FILE = HERE.parent / "frontend" / "leaderboard_data.json"
-PROMPT_VERSION = "v3"  # bump when the prompt changes so cached extractions are redone
+PROMPT_VERSION = "v4"  # bump when the prompt changes so cached extractions are redone
 
 TITLE_KEYWORDS = re.compile(
     r"predict|forecast|will |crash|rally|bubble|collapse|correct|target|outlook|"
@@ -66,8 +66,8 @@ class Prediction(BaseModel):
     timestamp_seconds: int = Field(description="Seconds into the video, from the nearest [mm:ss] marker")
     asset: Literal[tuple(list(ASSET_TICKERS) + ["STOCK"])]
     stock_ticker: Optional[str] = Field(None, description="Yahoo ticker when asset is STOCK, e.g. RELIANCE.NS, GOOGL")
-    direction: Literal["up", "down", "target_above", "target_below"]
-    target_value: Optional[float] = Field(None, description="Required for target_above/target_below, in the asset's own units")
+    direction: Literal["up", "down", "target_above", "target_below", "stays_above", "stays_below", "crash", "no_crash"]
+    target_value: Optional[float] = Field(None, description="The price level, required for target_* and stays_*, in the asset's own units")
     deadline: str = Field(description="YYYY-MM-DD by which the call should come true")
     conviction: Literal["strong", "hedged"] = Field(description="strong = stated as what will happen; hedged = could/might/likely")
 
@@ -83,15 +83,24 @@ Video title: {title}
 Published: {published}
 Supported assets: {assets}, or STOCK (give a Yahoo Finance ticker; Indian stocks end in .NS).
 
-Extract every call about where a supported asset is heading: up, down, or to a level.
-Include hedged calls ("could fall 20%", "likely to rally") and mark them conviction="hedged".
-Include calls the creator makes in the title if the video argues for them.
-Skip only pure advice with no market direction (e.g. "do SIPs", "diversify") and past-tense commentary.
-"The market"/"Indian markets" means NIFTY50; "US markets" means SP500.
+Extract the channel host's OWN calls about where a supported asset's price is heading.
+Directions:
+  up / down                 - "will rise", "will correct", "likely to rally"
+  target_above / target_below - "will reach 25,000", "can fall to 15,000"
+  stays_above / stays_below - "won't fall below 15,500", "won't cross 100" (negative calls with a level)
+  crash / no_crash          - "a crash is coming" / "no crash", "not a bubble" (crash = a 20%+ fall)
+Mark conviction="hedged" for could/might/likely, "strong" otherwise.
+Do NOT extract:
+  - guests' or other people's views, or models he describes ("according to X", "the Banner chart says")
+  - valuation or buy/sell opinions with no stated price outcome ("fairly valued", "worth buying", "should sell")
+  - things that aren't asset prices (inflation, GDP, interest rates, salaries, real estate)
+  - pure advice ("do SIPs", "diversify") and past-tense commentary
+"The market"/"Indian markets" means NIFTY50; "US markets"/"US stocks" means SP500; "US tech" means NASDAQ.
 Resolve deadlines relative to the publish date:
   "by year end" -> Dec 31 of that year; "next 12 months" -> publish date + 1 year;
-  "in 2026" -> 2026-12-31; "2026-2027" -> 2027-12-31; "next 5 years" -> publish date + 5 years;
-  "soon"/"short term" -> publish date + 90 days; no timeframe given -> publish date + 1 year.
+  "in 2026" -> 2026-12-31; "2026-2027" -> 2027-12-31; "next N years" -> publish date + N years;
+  "long term"/"over time" -> publish date + 5 years; "soon"/"short term" -> publish date + 90 days;
+  no timeframe given -> publish date + 1 year.
 Gold/silver are checked in USD/oz: if the creator gave a rupee price, use "up"/"down" instead of a target.
 USDINR means rupees per dollar (e.g. 100).
 Return up to 8 predictions, clearest first. Return an empty list only if there is truly no market call.
@@ -237,8 +246,8 @@ class Tracker:
             # Guardrails against hallucinated fields (repair what we can, drop the rest)
             if not 0 <= d["timestamp_seconds"] <= video_length:
                 d["timestamp_seconds"] = 0
-            if d["direction"].startswith("target") and not d["target_value"]:
-                d["direction"] = "up" if d["direction"] == "target_above" else "down"
+            if d["direction"].startswith(("target", "stays")) and not d["target_value"]:
+                d["direction"] = "up" if d["direction"] in ("target_above", "stays_above") else "down"
             if d["asset"] == "STOCK" and not d["stock_ticker"]:
                 dropped.append("stock without ticker")
                 continue
