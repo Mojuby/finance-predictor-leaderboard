@@ -1,0 +1,6 @@
+services:
+  - type: web
+    runtime: static
+    name: finance-predictor-leaderboard
+    buildCommand: "true"
+    staticPublishPath: ./frontend
